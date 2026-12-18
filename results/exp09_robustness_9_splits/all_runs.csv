@@ -1,0 +1,94 @@
+name,setting,split,family,init,mode,seed,lr,train_min,WER,CER,WER_strip,WER_raw
+V_arabic_bs8_fold1_s42,V_arabic_bs8,fold1,wav2vec2,wav2vec2-large-xlsr-53-arabic,full(CNN frozen),42,0.0001,69.7,8.36,1.93,8.61,11.62
+V_arabic_bs8_fold2_s42,V_arabic_bs8,fold2,wav2vec2,wav2vec2-large-xlsr-53-arabic,full(CNN frozen),42,0.0001,75.2,12.53,2.76,12.76,15.67
+V_arabic_bs8_fold3_s42,V_arabic_bs8,fold3,wav2vec2,wav2vec2-large-xlsr-53-arabic,full(CNN frozen),42,0.0001,79.9,19.2,7.05,19.45,22.78
+V_arabic_bs8_fold4_s42,V_arabic_bs8,fold4,wav2vec2,wav2vec2-large-xlsr-53-arabic,full(CNN frozen),42,0.0001,75.1,6.49,1.42,6.69,9.51
+V_arabic_bs8_fold5_s42,V_arabic_bs8,fold5,wav2vec2,wav2vec2-large-xlsr-53-arabic,full(CNN frozen),42,0.0001,78.8,8.51,2.7,8.67,11.23
+V_arabic_bs8_fold6_s42,V_arabic_bs8,fold6,wav2vec2,wav2vec2-large-xlsr-53-arabic,full(CNN frozen),42,0.0001,70.0,14.28,3.87,14.44,17.56
+V_arabic_bs8_fold7_s42,V_arabic_bs8,fold7,wav2vec2,wav2vec2-large-xlsr-53-arabic,full(CNN frozen),42,0.0001,78.8,9.27,3.29,9.45,12.29
+V_arabic_bs8_fold8_s42,V_arabic_bs8,fold8,wav2vec2,wav2vec2-large-xlsr-53-arabic,full(CNN frozen),42,0.0001,69.4,32.1,12.2,32.3,36.45
+V_arabic_bs8_s42,V_arabic_bs8,main,wav2vec2,wav2vec2-large-xlsr-53-arabic,full(CNN frozen),42,0.0001,65.5,14.27,3.87,14.37,17.35
+V_arabic_s42,V_arabic,main,wav2vec2,wav2vec2-large-xlsr-53-arabic,full(CNN frozen),42,0.0001,127.8,13.42,3.62,13.56,16.49
+V_arabic_s43,V_arabic,main,wav2vec2,wav2vec2-large-xlsr-53-arabic,full(CNN frozen),43,0.0001,124.4,12.19,3.41,12.31,15.34
+V_quran_bs8_fold1_s42,V_quran_bs8,fold1,wav2vec2,wav2vec2-large-xlsr-53-arabic-quran-v2,full(CNN frozen),42,0.0001,71.2,5.43,1.26,5.69,8.45
+V_quran_bs8_fold2_s42,V_quran_bs8,fold2,wav2vec2,wav2vec2-large-xlsr-53-arabic-quran-v2,full(CNN frozen),42,0.0001,75.0,9.67,2.09,9.84,12.42
+V_quran_bs8_fold3_s42,V_quran_bs8,fold3,wav2vec2,wav2vec2-large-xlsr-53-arabic-quran-v2,full(CNN frozen),42,0.0001,79.9,13.04,4.2,13.08,16.24
+V_quran_bs8_fold4_s42,V_quran_bs8,fold4,wav2vec2,wav2vec2-large-xlsr-53-arabic-quran-v2,full(CNN frozen),42,0.0001,75.7,4.25,0.88,4.47,6.61
+V_quran_bs8_fold5_s42,V_quran_bs8,fold5,wav2vec2,wav2vec2-large-xlsr-53-arabic-quran-v2,full(CNN frozen),42,0.0001,79.4,6.34,2.13,6.61,8.54
+V_quran_bs8_fold6_s42,V_quran_bs8,fold6,wav2vec2,wav2vec2-large-xlsr-53-arabic-quran-v2,full(CNN frozen),42,0.0001,70.1,7.84,1.99,8.04,10.66
+V_quran_bs8_fold7_s42,V_quran_bs8,fold7,wav2vec2,wav2vec2-large-xlsr-53-arabic-quran-v2,full(CNN frozen),42,0.0001,78.9,6.37,2.71,6.55,8.63
+V_quran_bs8_fold8_s42,V_quran_bs8,fold8,wav2vec2,wav2vec2-large-xlsr-53-arabic-quran-v2,full(CNN frozen),42,0.0001,70.0,22.37,7.7,22.73,27.26
+V_quran_bs8_s42,V_quran_bs8,main,wav2vec2,wav2vec2-large-xlsr-53-arabic-quran-v2,full(CNN frozen),42,0.0001,63.9,9.47,2.78,9.61,12.14
+V_quran_lr5e5_s42,V_quran_lr5e5,main,wav2vec2,wav2vec2-large-xlsr-53-arabic-quran-v2,full(CNN frozen),42,5e-05,124.6,9.27,2.67,9.42,11.91
+V_quran_s42,V_quran,main,wav2vec2,wav2vec2-large-xlsr-53-arabic-quran-v2,full(CNN frozen),42,0.0001,126.1,9.49,2.76,9.61,12.24
+V_quran_s43,V_quran,main,wav2vec2,wav2vec2-large-xlsr-53-arabic-quran-v2,full(CNN frozen),43,0.0001,124.5,9.79,2.83,9.92,12.53
+W_general_full10000_s42,W_general_full10000,main,whisper,whisper-base,full,42,1e-05,46.2,23.82,7.23,24.0,26.76
+W_general_full3000_s42,W_general_full3000,main,whisper,whisper-base,full,42,1e-05,13.9,25.18,7.6,25.37,28.19
+W_general_full_fold1_s42,W_general_full,fold1,whisper,whisper-base,full,42,1e-05,4.6,22.03,5.94,22.42,25.82
+W_general_full_fold2_s42,W_general_full,fold2,whisper,whisper-base,full,42,1e-05,4.6,26.84,7.27,27.07,30.38
+W_general_full_fold3_s42,W_general_full,fold3,whisper,whisper-base,full,42,1e-05,4.7,34.43,10.79,34.77,39.16
+W_general_full_fold4_s42,W_general_full,fold4,whisper,whisper-base,full,42,1e-05,4.7,21.43,5.63,21.89,24.97
+W_general_full_fold5_s42,W_general_full,fold5,whisper,whisper-base,full,42,1e-05,4.6,21.06,5.99,21.46,24.18
+W_general_full_fold6_s42,W_general_full,fold6,whisper,whisper-base,full,42,1e-05,4.7,29.01,8.11,29.41,33.16
+W_general_full_fold7_s42,W_general_full,fold7,whisper,whisper-base,full,42,1e-05,4.7,21.81,6.68,22.19,25.44
+W_general_full_fold8_s42,W_general_full,fold8,whisper,whisper-base,full,42,1e-05,4.5,45.1,16.36,45.53,49.49
+W_general_full_s42,W_general_full,main,whisper,whisper-base,full,42,1e-05,4.6,29.68,8.9,29.87,33.14
+W_general_full_s43,W_general_full,main,whisper,whisper-base,full,43,1e-05,4.6,29.2,8.67,29.44,32.52
+W_general_full_s44,W_general_full,main,whisper,whisper-base,full,44,1e-05,4.7,29.39,8.71,29.63,32.79
+W_tarteel_decoder_fold1_s42,W_tarteel_decoder,fold1,whisper,whisper-base-ar-quran,decoder_only,42,1e-05,3.0,5.12,1.48,5.33,7.04
+W_tarteel_decoder_fold2_s42,W_tarteel_decoder,fold2,whisper,whisper-base-ar-quran,decoder_only,42,1e-05,3.0,8.0,2.19,8.15,9.88
+W_tarteel_decoder_fold3_s42,W_tarteel_decoder,fold3,whisper,whisper-base-ar-quran,decoder_only,42,1e-05,3.0,10.51,3.52,10.63,12.49
+W_tarteel_decoder_fold4_s42,W_tarteel_decoder,fold4,whisper,whisper-base-ar-quran,decoder_only,42,1e-05,3.0,3.56,0.94,3.77,4.97
+W_tarteel_decoder_fold5_s42,W_tarteel_decoder,fold5,whisper,whisper-base-ar-quran,decoder_only,42,1e-05,3.0,5.79,2.0,6.05,7.21
+W_tarteel_decoder_fold6_s42,W_tarteel_decoder,fold6,whisper,whisper-base-ar-quran,decoder_only,42,1e-05,2.9,6.2,1.88,6.45,7.8
+W_tarteel_decoder_fold7_s42,W_tarteel_decoder,fold7,whisper,whisper-base-ar-quran,decoder_only,42,1e-05,2.9,6.37,2.84,6.65,7.77
+W_tarteel_decoder_fold8_s42,W_tarteel_decoder,fold8,whisper,whisper-base-ar-quran,decoder_only,42,1e-05,2.9,17.99,6.92,18.53,21.29
+W_tarteel_decoder_lr2e5_fold1_s42,W_tarteel_decoder_lr2e5,fold1,whisper,whisper-base-ar-quran,decoder_only,42,2e-05,2.9,5.03,1.47,5.27,7.1
+W_tarteel_decoder_lr2e5_fold2_s42,W_tarteel_decoder_lr2e5,fold2,whisper,whisper-base-ar-quran,decoder_only,42,2e-05,3.0,7.39,1.99,7.51,9.31
+W_tarteel_decoder_lr2e5_fold3_s42,W_tarteel_decoder_lr2e5,fold3,whisper,whisper-base-ar-quran,decoder_only,42,2e-05,3.0,10.08,3.55,10.3,12.36
+W_tarteel_decoder_lr2e5_fold4_s42,W_tarteel_decoder_lr2e5,fold4,whisper,whisper-base-ar-quran,decoder_only,42,2e-05,3.0,3.24,0.89,3.46,4.81
+W_tarteel_decoder_lr2e5_fold5_s42,W_tarteel_decoder_lr2e5,fold5,whisper,whisper-base-ar-quran,decoder_only,42,2e-05,3.0,5.15,1.78,5.34,6.58
+W_tarteel_decoder_lr2e5_fold6_s42,W_tarteel_decoder_lr2e5,fold6,whisper,whisper-base-ar-quran,decoder_only,42,2e-05,2.9,5.62,1.8,5.87,7.28
+W_tarteel_decoder_lr2e5_fold7_s42,W_tarteel_decoder_lr2e5,fold7,whisper,whisper-base-ar-quran,decoder_only,42,2e-05,2.9,6.04,2.74,6.27,7.36
+W_tarteel_decoder_lr2e5_fold8_s42,W_tarteel_decoder_lr2e5,fold8,whisper,whisper-base-ar-quran,decoder_only,42,2e-05,3.0,18.68,7.58,19.18,21.86
+W_tarteel_decoder_s42,W_tarteel_decoder,main,whisper,whisper-base-ar-quran,decoder_only,42,1e-05,3.0,7.65,3.01,7.75,9.17
+W_tarteel_decoder_s43,W_tarteel_decoder,main,whisper,whisper-base-ar-quran,decoder_only,43,1e-05,2.9,8.13,3.1,8.24,9.65
+W_tarteel_decoder_s44,W_tarteel_decoder,main,whisper,whisper-base-ar-quran,decoder_only,44,1e-05,3.0,7.67,3.2,7.77,9.31
+W_tarteel_full_2000_s42,W_tarteel_full_2000,main,whisper,whisper-base-ar-quran,full,42,1e-05,9.3,7.29,2.64,7.39,9.02
+W_tarteel_full_fold1_s42,W_tarteel_full,fold1,whisper,whisper-base-ar-quran,full,42,1e-05,4.6,4.76,1.37,4.99,6.83
+W_tarteel_full_fold2_s42,W_tarteel_full,fold2,whisper,whisper-base-ar-quran,full,42,1e-05,4.5,7.47,1.95,7.58,9.33
+W_tarteel_full_fold3_s42,W_tarteel_full,fold3,whisper,whisper-base-ar-quran,full,42,1e-05,4.7,8.73,2.85,8.9,10.89
+W_tarteel_full_fold4_s42,W_tarteel_full,fold4,whisper,whisper-base-ar-quran,full,42,1e-05,4.5,2.96,0.76,3.18,4.31
+W_tarteel_full_fold5_s42,W_tarteel_full,fold5,whisper,whisper-base-ar-quran,full,42,1e-05,4.6,5.31,1.86,5.52,6.87
+W_tarteel_full_fold6_s42,W_tarteel_full,fold6,whisper,whisper-base-ar-quran,full,42,1e-05,4.5,5.62,1.72,5.85,7.36
+W_tarteel_full_fold7_s42,W_tarteel_full,fold7,whisper,whisper-base-ar-quran,full,42,1e-05,4.6,6.04,2.65,6.25,7.49
+W_tarteel_full_fold8_s42,W_tarteel_full,fold8,whisper,whisper-base-ar-quran,full,42,1e-05,4.6,17.83,7.13,18.29,21.14
+W_tarteel_full_lr2e5_fold1_s42,W_tarteel_full_lr2e5,fold1,whisper,whisper-base-ar-quran,full,42,2e-05,4.6,4.45,1.27,4.69,6.48
+W_tarteel_full_lr2e5_fold2_s42,W_tarteel_full_lr2e5,fold2,whisper,whisper-base-ar-quran,full,42,2e-05,4.5,6.73,1.73,6.87,8.73
+W_tarteel_full_lr2e5_fold3_s42,W_tarteel_full_lr2e5,fold3,whisper,whisper-base-ar-quran,full,42,2e-05,4.7,8.86,3.0,9.07,11.18
+W_tarteel_full_lr2e5_fold4_s42,W_tarteel_full_lr2e5,fold4,whisper,whisper-base-ar-quran,full,42,2e-05,4.6,2.54,0.66,2.76,4.03
+W_tarteel_full_lr2e5_fold5_s42,W_tarteel_full_lr2e5,fold5,whisper,whisper-base-ar-quran,full,42,2e-05,4.6,5.13,1.76,5.23,6.4
+W_tarteel_full_lr2e5_fold6_s42,W_tarteel_full_lr2e5,fold6,whisper,whisper-base-ar-quran,full,42,2e-05,4.5,5.32,1.55,5.55,7.03
+W_tarteel_full_lr2e5_fold7_s42,W_tarteel_full_lr2e5,fold7,whisper,whisper-base-ar-quran,full,42,2e-05,4.5,6.12,2.67,6.32,7.57
+W_tarteel_full_lr2e5_fold8_s42,W_tarteel_full_lr2e5,fold8,whisper,whisper-base-ar-quran,full,42,2e-05,4.5,17.3,6.61,17.71,20.83
+W_tarteel_full_lr2e5_s42,W_tarteel_full_lr2e5,main,whisper,whisper-base-ar-quran,full,42,2e-05,4.6,6.64,2.69,6.73,8.39
+W_tarteel_full_lr2e5_s43,W_tarteel_full_lr2e5,main,whisper,whisper-base-ar-quran,full,43,2e-05,4.6,6.49,2.2,6.59,8.22
+W_tarteel_full_lr2e5_s44,W_tarteel_full_lr2e5,main,whisper,whisper-base-ar-quran,full,44,2e-05,4.6,6.59,2.69,6.71,8.37
+W_tarteel_full_lr5e5_s42,W_tarteel_full_lr5e5,main,whisper,whisper-base-ar-quran,full,42,5e-05,4.6,6.82,2.37,6.95,8.74
+W_tarteel_full_lr5e6_s42,W_tarteel_full_lr5e6,main,whisper,whisper-base-ar-quran,full,42,5e-06,4.6,8.05,3.68,8.17,9.75
+W_tarteel_full_s42,W_tarteel_full,main,whisper,whisper-base-ar-quran,full,42,1e-05,4.5,7.19,2.98,7.31,8.94
+W_tarteel_full_s43,W_tarteel_full,main,whisper,whisper-base-ar-quran,full,43,1e-05,4.6,7.53,2.94,7.64,9.22
+W_tarteel_full_s44,W_tarteel_full,main,whisper,whisper-base-ar-quran,full,44,1e-05,4.6,7.91,3.35,8.03,9.71
+W_tarteel_lora_fold1_s42,W_tarteel_lora,fold1,whisper,whisper-base-ar-quran,lora,42,0.001,4.5,5.15,1.5,5.43,7.48
+W_tarteel_lora_fold2_s42,W_tarteel_lora,fold2,whisper,whisper-base-ar-quran,lora,42,0.001,4.5,7.78,2.07,7.9,9.95
+W_tarteel_lora_fold3_s42,W_tarteel_lora,fold3,whisper,whisper-base-ar-quran,lora,42,0.001,4.5,11.14,4.58,11.35,13.63
+W_tarteel_lora_fold4_s42,W_tarteel_lora,fold4,whisper,whisper-base-ar-quran,lora,42,0.001,4.5,3.26,0.84,3.63,4.99
+W_tarteel_lora_fold5_s42,W_tarteel_lora,fold5,whisper,whisper-base-ar-quran,lora,42,0.001,4.5,6.0,2.19,6.21,7.48
+W_tarteel_lora_fold6_s42,W_tarteel_lora,fold6,whisper,whisper-base-ar-quran,lora,42,0.001,4.4,6.51,2.05,6.71,8.32
+W_tarteel_lora_fold7_s42,W_tarteel_lora,fold7,whisper,whisper-base-ar-quran,lora,42,0.001,4.4,6.98,2.88,7.16,8.43
+W_tarteel_lora_fold8_s42,W_tarteel_lora,fold8,whisper,whisper-base-ar-quran,lora,42,0.001,4.4,19.78,7.97,20.2,23.45
+W_tarteel_lora_lr2e3_s42,W_tarteel_lora_lr2e3,main,whisper,whisper-base-ar-quran,lora,42,0.002,4.5,8.58,2.93,8.69,10.51
+W_tarteel_lora_lr5e4_s42,W_tarteel_lora_lr5e4,main,whisper,whisper-base-ar-quran,lora,42,0.0005,4.5,7.74,2.59,7.89,9.66
+W_tarteel_lora_s42,W_tarteel_lora,main,whisper,whisper-base-ar-quran,lora,42,0.001,4.5,7.57,2.97,7.7,9.41
+W_tarteel_lora_s43,W_tarteel_lora,main,whisper,whisper-base-ar-quran,lora,43,0.001,4.4,7.59,2.57,7.64,9.48
+W_tarteel_lora_s44,W_tarteel_lora,main,whisper,whisper-base-ar-quran,lora,44,0.001,4.4,6.92,2.4,7.02,8.68

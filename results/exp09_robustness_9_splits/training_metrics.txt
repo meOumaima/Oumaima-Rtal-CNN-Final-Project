@@ -1,0 +1,21 @@
+WER (%) of each setting on each test set (seed 42). main = original test set; fold1..fold8 = eight other pairs of unseen reciters.
+
+               setting       main      fold1      fold2      fold3      fold4      fold5      fold6      fold7      fold8  mean_over_splits   n_splits
+              V_arabic      13.42                                                                                              13.42          1
+          V_arabic_bs8      14.27       8.36      12.53       19.2       6.49       8.51      14.28       9.27       32.1      13.89          9
+               V_quran       9.49                                                                                               9.49          1
+           V_quran_bs8       9.47       5.43       9.67      13.04       4.25       6.34       7.84       6.37      22.37       9.42          9
+         V_quran_lr5e5       9.27                                                                                               9.27          1
+        W_general_full      29.68      22.03      26.84      34.43      21.43      21.06      29.01      21.81       45.1      27.93          9
+   W_general_full10000      23.82                                                                                              23.82          1
+    W_general_full3000      25.18                                                                                              25.18          1
+     W_tarteel_decoder       7.65       5.12        8.0      10.51       3.56       5.79        6.2       6.37      17.99       7.91          9
+W_tarteel_decoder_lr2e5                  5.03       7.39      10.08       3.24       5.15       5.62       6.04      18.68       7.65          8
+        W_tarteel_full       7.19       4.76       7.47       8.73       2.96       5.31       5.62       6.04      17.83       7.32          9
+   W_tarteel_full_2000       7.29                                                                                               7.29          1
+  W_tarteel_full_lr2e5       6.64       4.45       6.73       8.86       2.54       5.13       5.32       6.12       17.3       7.01          9
+  W_tarteel_full_lr5e5       6.82                                                                                               6.82          1
+  W_tarteel_full_lr5e6       8.05                                                                                               8.05          1
+        W_tarteel_lora       7.57       5.15       7.78      11.14       3.26        6.0       6.51       6.98      19.78       8.24          9
+  W_tarteel_lora_lr2e3       8.58                                                                                               8.58          1
+  W_tarteel_lora_lr5e4       7.74                                                                                               7.74          1

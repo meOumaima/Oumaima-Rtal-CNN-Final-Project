@@ -1,0 +1,53 @@
+
+=== Naql (hamza moved to previous letter) ===
+Whisper   reference: اِلَالْوَاحِ           prediction: الْوَاحِ
+Whisper   reference: اَلَالْوَاحَ           prediction: الْوَاحَ
+Whisper   reference: اَلَاعْدَآءَ          prediction: اَلَاعْدَاءَ
+Whisper   reference: اَلَالْوَاحَ           prediction: لَلْوَاحَ
+Whisper   reference: وَالَاغْلَالَ          prediction: وَلَاغْلَالَ
+Whisper   reference: اَلَادْنَى             prediction: اَدْنَى
+Whisper   reference: كَالَانْعَامِ          prediction: كَلًَا
+Whisper   reference: وَالَاصَالِ            prediction: وَالَا
+Whisper   reference: اِلَاعْرَابُ           prediction: اَرَابُ
+Whisper   reference: اِلَاهٍ                prediction: اِلَهٍ
+Whisper   reference: اَلَانْبِئَاءَ        prediction: اَلَانْبِيَاءَ
+Whisper   reference: اُلَانَامِلَ           prediction: لَنَا
+Whisper   reference: اَلَايَّامُ            prediction: لَيَّامُنُ
+Whisper   reference: اَلَاخِرَةِ            prediction: الَاخِرَةِ
+Whisper   reference: اُلَانْبِئَاءَ        prediction: اُلَانبِيَاءَ
+Whisper   reference: اَلَاغْلَالُ           prediction: لَاغْلَالُ
+Whisper   reference: اَلَارْضَ              prediction: اَرْضَ
+Whisper   reference: اِلَاخِرَةِ            prediction: خِرَةِ
+Whisper   reference: اُلَامْثَالَ           prediction: لَمْ
+Whisper   reference: اِلَابْصَارُ           prediction: نَبْصَارُ
+Wav2Vec2  reference: اَلَالْوَاحَ           prediction: اَلْوَاحَ
+Wav2Vec2  reference: اَلَاعْدَآءَ          prediction: الَعْدَاءَ
+Wav2Vec2  reference: اَلَادْنَى             prediction: الَدْنَا
+Wav2Vec2  reference: اَلَارْضِ              prediction: اَلَارْضِوَةَ
+Wav2Vec2  reference: اِلَاهٍ                prediction: اِلَهِ
+Wav2Vec2  reference: اَلَانْبِئَاءَ        prediction: الَانْبِئَاءَ
+Wav2Vec2  reference: اُلَانَامِلَ           prediction: اُلَنَامِلَ
+Wav2Vec2  reference: اَلَايَّامُ            prediction: اَلَايَّامٌ
+Wav2Vec2  reference: اَلَامْرَ              prediction: اَلَمْرَكٌ
+Wav2Vec2  reference: اُلَانْبِئَاءَ        prediction: اُلَانْبِئَاءَ
+
+=== Madd badal (آ, أُو, إِي) ===
+Whisper   reference: آبَاءَنَا              prediction: آبَاءَ
+Whisper   reference: سَوْآتِهِمَا           prediction: سَوْءَاتِهِمَا
+Whisper   reference: سَوْآتِكُمْ            prediction: آتِكُمْ
+Whisper   reference: فَأُولَئِكَ            prediction: اُولَئِكَ
+Whisper   reference: بِآيَةٍ                prediction: يَبِئَايَةٍ
+Wav2Vec2  reference: سَوْآتِهِمَا           prediction: سَوْئاتِهِمَا
+Wav2Vec2  reference: سَوْآتِكُمْ            prediction: يُوَارِيسَوْؤَاتِكُمْ
+Wav2Vec2  reference: فَأُولَئِكَ            prediction: أُولَئِكَ
+Wav2Vec2  reference: وَأُولَئِكَ            prediction: وَأُولَئِكَهُمْ
+Wav2Vec2  reference: أُولَاءِ               prediction: None
+Wav2Vec2  reference: آدَمَ                  prediction: ءدَمَ
+
+=== Mim al-jam' + silah (...هُمُو) ===
+Whisper   reference: فَلَكُمُو              prediction: لَكُمُو
+Whisper   reference: اَنْتُمُو              prediction: اَنتُوا
+Wav2Vec2  reference: اِنَّكُمُو             prediction: اِِنَّكُمُو
+Wav2Vec2  reference: تَدْعُوهُمُو           prediction: تَدَعُوهُمُو
+Wav2Vec2  reference: اَهَمَّتْهُمُو         prediction: هَمَّتْهُمُو
+Wav2Vec2  reference: مِتُّمُو               prediction: مِدتُمُو

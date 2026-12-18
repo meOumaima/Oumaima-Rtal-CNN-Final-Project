@@ -1,0 +1,20 @@
+reading: FineTuningTrials_new\Trial3C_WhisperTarteel_FullFT_lr2e-5\results\W_tarteel_full_lr2e5_s42_predictions.csv
+reading: FineTuningTrials_new\Trial3G_Wav2Vec2Quran_FullFT\results\V_quran_s42_predictions.csv
+
+Clips: 1250
+Words in the reference text: 9306
+Words counted: 6857 (first and last word of every clip skipped, because the clips are cut from longer audio and can start/end in the middle of a word)
+
+group                        model        words    wrong    exact %  letters %
+Naql (hamza moved to previous letter) Whisper        110       20      18.2%      17.3%
+Naql (hamza moved to previous letter) Wav2Vec2       110       13      11.8%      10.0%
+Madd badal (آ, أُو, إِي)     Whisper        165        5       3.0%       3.0%
+Madd badal (آ, أُو, إِي)     Wav2Vec2       165        6       3.6%       3.6%
+Mim al-jam' + silah (...هُمُو) Whisper         81        2       2.5%       2.5%
+Mim al-jam' + silah (...هُمُو) Wav2Vec2        81        4       4.9%       2.5%
+All other words (none of the 3) Whisper       6502      323       5.0%       3.8%
+All other words (none of the 3) Wav2Vec2      6502      565       8.7%       7.0%
+All words                    Whisper       6857      350       5.1%       4.0%
+All words                    Wav2Vec2      6857      588       8.6%       6.9%
+
+Saved in C:\Users\HP\Desktop\Warsh_Project_CNN\Warsh_error_analysis : fig_warsh_errors.png, warsh_error_table.csv, examples_of_mistakes.txt, analysis_log.txt, and a copy of this script

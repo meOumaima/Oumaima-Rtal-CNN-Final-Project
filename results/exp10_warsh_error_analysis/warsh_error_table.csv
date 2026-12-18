@@ -1,0 +1,11 @@
+﻿group,model,words,wrong_exact,error_exact_%,wrong_letters_only,error_letters_only_%
+Naql (hamza moved to previous letter),Whisper,110,20,18.2,19,17.3
+Naql (hamza moved to previous letter),Wav2Vec2,110,13,11.8,11,10.0
+"Madd badal (آ, أُو, إِي)",Whisper,165,5,3.0,5,3.0
+"Madd badal (آ, أُو, إِي)",Wav2Vec2,165,6,3.6,6,3.6
+Mim al-jam' + silah (...هُمُو),Whisper,81,2,2.5,2,2.5
+Mim al-jam' + silah (...هُمُو),Wav2Vec2,81,4,4.9,2,2.5
+All other words (none of the 3),Whisper,6502,323,5.0,247,3.8
+All other words (none of the 3),Wav2Vec2,6502,565,8.7,456,7.0
+All words,Whisper,6857,350,5.1,273,4.0
+All words,Wav2Vec2,6857,588,8.6,475,6.9

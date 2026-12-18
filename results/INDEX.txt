@@ -1,0 +1,39 @@
+TRIAL OVERVIEW (original test set, normalized WER/CER in %, mean +/- standard deviation over seeds)
+
+Trial3A_WhisperGeneral_FullFT
+  start: openai/whisper-base (general, no Quran background)
+  method: Full fine-tuning
+  seeds: 3   WER: 29.42 +/- 0.24   CER: 8.76 +/- 0.12
+
+Trial3B_WhisperTarteel_FullFT_lr1e-5
+  start: tarteel-ai/whisper-base-ar-quran (Quran background)
+  method: Full fine-tuning
+  seeds: 3   WER: 7.54 +/- 0.36   CER: 3.09 +/- 0.23
+
+Trial3C_WhisperTarteel_FullFT_lr2e-5
+  start: tarteel-ai/whisper-base-ar-quran (Quran background)
+  method: Full fine-tuning
+  seeds: 3   WER: 6.57 +/- 0.08   CER: 2.53 +/- 0.28
+
+Trial3D_WhisperTarteel_DecoderOnly
+  start: tarteel-ai/whisper-base-ar-quran (Quran background)
+  method: Decoder-only (encoder frozen)
+  seeds: 3   WER: 7.82 +/- 0.27   CER: 3.10 +/- 0.09
+
+Trial3E_WhisperTarteel_LoRA
+  start: tarteel-ai/whisper-base-ar-quran (Quran background)
+  method: LoRA (small add-on matrices)
+  seeds: 3   WER: 7.36 +/- 0.38   CER: 2.65 +/- 0.29
+
+Trial3F_Wav2Vec2Arabic_FullFT
+  start: jonatasgrosman/wav2vec2-large-xlsr-53-arabic (no Quran background)
+  method: Full fine-tuning (CNN frozen), CTC
+  seeds: 2   WER: 12.80 +/- 0.87   CER: 3.52 +/- 0.15
+
+Trial3G_Wav2Vec2Quran_FullFT
+  start: rabah2026/wav2vec2-large-xlsr-53-arabic-quran-v2 (Quran background)
+  method: Full fine-tuning (CNN frozen), CTC
+  seeds: 2   WER: 9.64 +/- 0.21   CER: 2.79 +/- 0.05
+
+Trial3H_Robustness_9TestSplits
+  the models above tested on 9 sets of unseen reciters

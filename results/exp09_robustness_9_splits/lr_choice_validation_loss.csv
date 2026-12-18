@@ -1,0 +1,15 @@
+name,mode,lr,seed,val_loss_min,val_loss_final,test_WER
+W_tarteel_full_lr5e6_s42,full,5e-06,42,0.0673,0.0673,8.05
+W_tarteel_full_2000_s42,full,1e-05,42,0.0584,0.0631,7.29
+W_tarteel_full_s42,full,1e-05,42,0.0589,0.0591,7.19
+W_tarteel_full_s43,full,1e-05,43,0.0584,0.0584,7.53
+W_tarteel_full_s44,full,1e-05,44,0.0584,0.0584,7.91
+W_tarteel_full_lr2e5_s42,full,2e-05,42,0.0559,0.0569,6.64
+W_tarteel_full_lr2e5_s43,full,2e-05,43,0.0562,0.0562,6.49
+W_tarteel_full_lr2e5_s44,full,2e-05,44,0.0557,0.0564,6.59
+W_tarteel_full_lr5e5_s42,full,5e-05,42,0.057,0.0575,6.82
+W_tarteel_lora_lr5e4_s42,lora,0.0005,42,0.0619,0.0627,7.74
+W_tarteel_lora_s42,lora,0.001,42,0.0614,0.0614,7.57
+W_tarteel_lora_s43,lora,0.001,43,0.0595,0.0595,7.59
+W_tarteel_lora_s44,lora,0.001,44,0.0601,0.0601,6.92
+W_tarteel_lora_lr2e3_s42,lora,0.002,42,0.0654,0.0654,8.58
