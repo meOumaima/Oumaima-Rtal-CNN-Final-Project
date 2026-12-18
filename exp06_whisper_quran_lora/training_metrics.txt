@@ -1,0 +1,42 @@
+Trial3E_WhisperTarteel_LoRA
+===========================
+
+Starting model : tarteel-ai/whisper-base-ar-quran (Quran background)
+Method         : LoRA (small add-on matrices)
+Learning rate  : 1e-3
+Seeds          : 42, 43, 44
+Training set   : original train split; validation split for monitoring; test = Al-Husari + Safiyah Sheikh (never used in training)
+
+Hyperparameters:
+  per_device_train_batch_size=16, gradient_accumulation_steps=1, warmup_steps=100, max_steps=1000, fp16=True, gradient_checkpointing=False, eval every 250 steps (validation loss), logging every 25 steps, no intermediate checkpoints (the final model, step 1000, is the one tested), AdamW with linear decay, weight_decay=0; LoRA: r=32, lora_alpha=64, lora_dropout=0.05, target_modules=[q_proj, v_proj]; merged into the model after training. 
+
+Why this trial:
+  Only small add-on matrices are trained. Answers: does a cheaper method match full fine-tuning?
+
+Run W_tarteel_lora_s42 (seed 42, trained in 4.5 min, trainable parameters 1179648):
+  wer_raw                  0.0941 (9.41%)
+  cer_raw                  0.0298 (2.98%)
+  wer_strip_diacritics     0.0770 (7.70%)
+  cer_strip_diacritics     0.0303 (3.03%)
+  wer_normalize_letters    0.0757 (7.57%)
+  cer_normalize_letters    0.0297 (2.97%)
+
+Run W_tarteel_lora_s43 (seed 43, trained in 4.4 min, trainable parameters 1179648):
+  wer_raw                  0.0948 (9.48%)
+  cer_raw                  0.0276 (2.76%)
+  wer_strip_diacritics     0.0764 (7.64%)
+  cer_strip_diacritics     0.0263 (2.63%)
+  wer_normalize_letters    0.0759 (7.59%)
+  cer_normalize_letters    0.0257 (2.57%)
+
+Run W_tarteel_lora_s44 (seed 44, trained in 4.4 min, trainable parameters 1179648):
+  wer_raw                  0.0868 (8.68%)
+  cer_raw                  0.0261 (2.61%)
+  wer_strip_diacritics     0.0702 (7.02%)
+  cer_strip_diacritics     0.0246 (2.46%)
+  wer_normalize_letters    0.0692 (6.92%)
+  cer_normalize_letters    0.0240 (2.40%)
+
+Mean +/- standard deviation over seeds (normalized, the headline numbers):
+  WER 7.36 +/- 0.38 %
+  CER 2.65 +/- 0.29 %

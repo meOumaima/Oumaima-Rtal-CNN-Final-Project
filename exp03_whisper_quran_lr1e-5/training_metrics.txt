@@ -1,0 +1,42 @@
+Trial3B_WhisperTarteel_FullFT_lr1e-5
+====================================
+
+Starting model : tarteel-ai/whisper-base-ar-quran (Quran background)
+Method         : Full fine-tuning
+Learning rate  : 1e-5
+Seeds          : 42, 43, 44
+Training set   : original train split; validation split for monitoring; test = Al-Husari + Safiyah Sheikh (never used in training)
+
+Hyperparameters:
+  per_device_train_batch_size=16, gradient_accumulation_steps=1, warmup_steps=100, max_steps=1000, fp16=True, gradient_checkpointing=False, eval every 250 steps (validation loss), logging every 25 steps, no intermediate checkpoints (the final model, step 1000, is the one tested), AdamW with linear decay, weight_decay=0
+
+Why this trial:
+  Whisper with Quran background, all weights trained, default learning rate.
+
+Run W_tarteel_full_s42 (seed 42, trained in 4.5 min, trainable parameters 71825920):
+  wer_raw                  0.0894 (8.94%)
+  cer_raw                  0.0299 (2.99%)
+  wer_strip_diacritics     0.0731 (7.31%)
+  cer_strip_diacritics     0.0304 (3.04%)
+  wer_normalize_letters    0.0719 (7.19%)
+  cer_normalize_letters    0.0298 (2.98%)
+
+Run W_tarteel_full_s43 (seed 43, trained in 4.6 min, trainable parameters 71825920):
+  wer_raw                  0.0922 (9.22%)
+  cer_raw                  0.0312 (3.12%)
+  wer_strip_diacritics     0.0764 (7.64%)
+  cer_strip_diacritics     0.0299 (2.99%)
+  wer_normalize_letters    0.0753 (7.53%)
+  cer_normalize_letters    0.0294 (2.94%)
+
+Run W_tarteel_full_s44 (seed 44, trained in 4.6 min, trainable parameters 71825920):
+  wer_raw                  0.0971 (9.71%)
+  cer_raw                  0.0332 (3.32%)
+  wer_strip_diacritics     0.0803 (8.03%)
+  cer_strip_diacritics     0.0341 (3.41%)
+  wer_normalize_letters    0.0791 (7.91%)
+  cer_normalize_letters    0.0335 (3.35%)
+
+Mean +/- standard deviation over seeds (normalized, the headline numbers):
+  WER 7.54 +/- 0.36 %
+  CER 3.09 +/- 0.23 %

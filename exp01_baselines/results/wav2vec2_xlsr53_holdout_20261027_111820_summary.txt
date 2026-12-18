@@ -1,0 +1,11 @@
+Model: rabah2026/wav2vec2-large-xlsr-53-arabic-quran-v2
+Split: holdout_test (1250 samples)
+Time: 610.3s (0.49s/sample)
+
+Metrics:
+  wer_raw                    0.2009
+  cer_raw                    0.0468
+  wer_strip_diacritics       0.1541
+  cer_strip_diacritics       0.0428
+  wer_normalize_letters      0.1327
+  cer_normalize_letters      0.0378

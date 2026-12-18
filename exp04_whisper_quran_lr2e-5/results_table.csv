@@ -1,0 +1,4 @@
+run,seed,wer_raw,cer_raw,wer_strip_diacritics,cer_strip_diacritics,wer_normalize_letters,cer_normalize_letters,train_minutes
+W_tarteel_full_lr2e5_s42,42,0.0839,0.0271,0.0673,0.0274,0.0664,0.0269,4.6
+W_tarteel_full_lr2e5_s43,43,0.0822,0.0264,0.0659,0.0225,0.0649,0.022,4.6
+W_tarteel_full_lr2e5_s44,44,0.0837,0.0277,0.0671,0.0274,0.0659,0.0269,4.6

@@ -1,0 +1,682 @@
+audio_path,text,surah,ayah_num,reciter,gender
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_325.wav,وَاكْتُبْ لَنَا فِي هَذِهِ الدُّنْيَا حَسَنَةً وَفِي اِلَاخِرَةِ إِنَّا هُدْنَا إِلَيْكَ,alAaraf,325,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_63.wav,لَا هُمْ يُنْصَرُونَ,alAnbiyaa,63,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Ibrahim_chunks\ayah_2.wav,وَإِنَّا لَفِي شَكٍّ مِمَّا تَدْعُونَنَا إِلَيْهِ مُرِيبٌ,Ibrahim,2,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_381.wav,تَّقُونَ,alAaraf,381,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_666.wav,قَالَ إِنَّ اللَّهَ اصْطَفَاهُ عَلَيْكُمْ وَزَادَهُ بَسْطَةً فِي الْعِلْمِ وَالْجِسْمِ,alBaqara,666,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_162.wav,كَذَلِكَ يُتِمُّ نِعْمَتَهُ عَلَيْكُمْ لَعَلَّكُمْ تُسْلِمُونَ,anNahl,162,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNajm_chunks\ayah_1.wav,بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ,anNajm,1,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_53.wav,ذَلِكُمْ خَيْرٌ لَكُمْ لَعَلَّكُمْ تَذَّكَّرُونَ,anNour,53,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_109.wav,وَنَادَوَاْ اَصْحَابَ الْجَنَّةِ أَنْ سَلَامٌ عَلَيْكُمْ,alAaraf,109,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_167.wav,وَكَانَ أَمْرُ اللَّهِ قَدْرًا مَقْدُورًا,alAhzab,167,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_147.wav,وَمَنَ اَرَادَ اَلَاخِرَةَ وَسَعَى لَهَا سَعْيَهَا وَهُوَ مُومِنٌ فَأُولَئِكَ,Israe,147,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_100.wav,يَا مَرْيَمُ اقْنُتِي لِرَبِّكِ وَاسْجُدِي وَارْكَعِي مَعَ الرَّاكِعِينَ,alImran,100,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yasin_chunks\ayah_38.wav,ذَلِكَ تَقْدِيرُ الْعَزِيزِ الْعَلِيمِ,Yasin,38,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_147.wav,فَمَنْ يَعْمَلْ مِنَ الصَّالِحَاتِ وَهُمْ مُومِنٌ فَلَا كُفْرَانَ لِسَعْيِهِ,alAnbiyaa,147,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_300.wav,وَاتَّخَذَ قَوْمُ مُوسَى مِنْ بَعْدِهِ مِنْ حُلِيِّهِمْ عِجْلًا جَسَدًا لَهُ خُوَارٌ,alAaraf,300,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_338.wav,قُلْ يَا أَيُّهَا النَّاسُ إِنِّي رَسُولُ اللَّهِ إِلَيْكُمْ جَمِيعًا اِلَّذِي لَهُ مُلْكُ اُلسَّ,alAaraf,338,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_150.wav,فَمَا كَانَ جَوَابَ قَوْمِهِ إِلَّا أَنْ قَالُوا اقْتُلُوهُ أَوْ حَرِقُوهُ,alAnkabut,150,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_33.wav,مَا يُرِيدُ اللَّهُ لِيَجْعَلَ عَلَيْكُمْ مِنْ حَرَجٍ,alMaeda,33,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_107.wav,أَمْ حَسِبَ الَّذِينَ يَعْمَلُونَ السَّيِّئَاتِ أَنْ يَسْبِقُونَا,alAnkabut,107,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_208.wav,وَلَهُمْ عَذَابٌ اَلِيمٌ,anNahl,208,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_765.wav,لِلْفُقَرَاءِ الَّذِينَ أُحْصِرُوا فِي سَبِيلِ اللَّهِ لَا يَسْتَطِيعُونَ ضَرْبًا فِي اِلَارْضِ,alBaqara,765,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_30.wav,فَرِيضَةً مِنَ اللَّهِ إِنَّ اللَّهَ كَانَ عَلِيمًا حَكِيمًا,anNisaa,30,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_19.wav,قَالَ قَائِلٌ مِنْهُمْ لَا تَقْتُلُوا يُوسُفَ وَأَلْقُوهُ فِي غَيَابَاتِ اِلْجُبِّ,Yusuf,19,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_213.wav,وَلَا تُجَادِلْ عَنِ الَّذِينَ يَخْتَانُونَ أَنْفُسَهُمْ إِنَّ اللَّهَ لَا يُحِبُّ مَنْ كَانَ خَوَّانًا اَثِيمًا,anNisaa,213,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_173.wav,وَمَا يَتَّبِعُ الَّذِينَ يَدْعُونَ مِنْ دُونِ اللَّهِ شُرَكَاءَ,Yunus,173,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_120.wav,فَلَمَّا رَجَعُوا إِلَى أَبِيهِمْ قَالُوا يَا أَبَانَا مُنِعَ مِنَّا الْكَيْلُ فَأَرْسِلْ مَعَنَا,Yusuf,120,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_33.wav,قَالَ يَا بُشْرَى هَذَا غُلُامٌ,Yusuf,33,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_65.wav,وَأُحِلَّتْ لَكُمُ اُلَانْعَامُ إِلَّا مَا يُتْلَى عَلَيْكُمْ فَاجْتَنِبُوا الرِّجْسَ مِنَ اَلَاوْثَانِ وَاجْتَنِبُوا قَوْلَ الزُّورِ,alHajj,65,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_51.wav,لِلَّذِينَ أَحْسَنُوا فِي هَذِهِ الدُّنْيَا حَسَنَةٌ,anNahl,51,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alKahf_chunks\ayah_30.wav,لَهُمَا نَهَرًا وَكَانَ لَهُ ثُمُرٌ فَقَالَ لِصَاحِبِهِ وَهُوَ يُحَاوِرُهُ أَنَا أَكْثَرُ مِنْكَ مَالًا,alKahf,30,Sheikh Ilyas Hajri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_754.wav,وَمَنْ يُوتَ الْحِكْمَةَ فَقَدُ ا۟وتِيَ خَيْرًا كَثِيرًا,alBaqara,754,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_42.wav,فَإِنْ شَهِدُوا فَأَمْسِكُوهُنَّ فِي الْبُيُوتِ حَتَّى يَتَوَفَّاهُنَّ الْمَوْتُ أَوْ يَجْعَلَ اللَّهُ لَهُنَّ سَبِيلًا,anNisaa,42,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_254.wav,لَمْ يَكُنِ اللَّهُ لِيَغْفِرَ لَهُمْ وَلَا لِيَهْدِيَهُمْ سَبِيلًا,anNisaa,254,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_135.wav,إِذْ قَالَ اللَّهُ يَا عِيسَى إِنِّي مُتَوَفِّيكَ وَرَافِعُكَ إِلَيَّ وَمُطَهِّرُكَ مِنَ الَّذِينَ كَفَرُوا وَجَاعِلُ,alImran,135,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_132.wav,وَكُلَّ إِنْسَانٍ اَلْزَمْنَاهُ طَائِرَهُ فِي عَنُقِهِ,Israe,132,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_453.wav,لِلَّذِينَ أَحْسَنُوا مِنْهُمْ وَاتَّقَوَا,alImran,453,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_192.wav,إِنَّ فَضْلَهُ كَانَ عَلَيْكَ كَبِيرًا,Israe,192,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_347.wav,وَحَيْثُ مَا كُنْتُمْ فَوَلُّوا وُجُوهَكُمْ شَطْرَهُ,alBaqara,347,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Mariam_chunks\ayah_1.wav,أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيم بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ كَهَيَعَصَ ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُ زَكَرِيَّاءَ,Mariam,1,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_148.wav,وَإِنْ جَادَلُوكَ فَقُلِ اللَّهُ أَعْلَمُ بِمَا تَعْمَلُونَ,alHajj,148,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_795.wav,وَلَا يَابَ اَلشُّهَدَاءُ اِ۪ذَا مَا دُعُوا,alBaqara,795,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Sad_chunks\ayah_57.wav,وَوَهَبْنَا لَهُ أَهْلَهُ وَمِثْلَهُمْ مَعَهُمْ رَحْمَةً مِنَّا وَذِكْرَى لِأُولِي اِلَالْبَابِ,Sad,57,Hasnae Sbai,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_205.wav,وَلَذِكْرُ اللَّهِ أَكْبَرُ,alAnkabut,205,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_137.wav,وَالَّذِينَ آمَنُوا وَلَمْ يُهَاجِرُوا مَا لَكُمْ مِنْ وَلَايَتِهِمْ مِنْ شَيْءٍ حَتَّى يُهَاجِرُوا,alAnfal,137,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_153.wav,وَكَذَلِكَ نَجْزِي مَنَ اَسْرَفَ وَلَمْ يُومِنْ بِآيَاتِ رَبِّهِ,Taha,153,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_137.wav,وَاللَّهُ مُخْرِجٌ مَا كُنْتُمْ تَكْتُمُونَ,alBaqara,137,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_685.wav,تِلْكَ الرُّسُلُ فَضَّلْنَا بَعْضَهُمْ عَلَى بَعْضٍ,alBaqara,685,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_109.wav,وَأَوْحَيْنَا إِلَيْهِمْ فِعْلَ الْخَيْرَاتِ وَإِقَامَ الصَّلَاةِ وَإِيتَاءَ اَلزَّكَاةِ وَكَانُوا لَنَا عَابِدِينَ,alAnbiyaa,109,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_122.wav,الْمُلْكُ يَوْمَئِذٍ لِلَّهِ,alHajj,122,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_109.wav,وَوَصَّيْنَا الْإِنْسَانَ بِوَالِدَيْهِ حُسْنًا,alAnkabut,109,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_50.wav,وَيَقُولُونَ هَؤُلَاءِ شُفَعَاءُنَا عِنْدَ اللَّهِ,Yunus,50,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_270.wav,رُونَ,alImran,270,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_489.wav,نْ ذَائِقَةُ الْمَوْتِ,alImran,489,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_360.wav,وَإِذْ قَالَتُ تُ اُمَّةٌ مِنْهُمْ لِمَ تَعِظُونَ قَوْمًا اِللَّهُ مُهْلِكُهُمُو أَوْ مُعَذِّبُهُمْ عَذَابًا شَدِيدًا قَالُوا مَعْذِرَةٌ اِلَى رَبِّكُمْ وَلَعَلَّهُمْ يَتَّ,alAaraf,360,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_179.wav,يَا أَيُّهَا النَّبِيءُ اِنَّا أَرْسَلْنَاكَ شَاهِدًا وَمُبَشِّرًا وَنَذِيرًا وَدَاعِيًا اِلَى اللَّهِ بِإِذْنِهِ وَسِرَاجًا مُنِيرًا,alAhzab,179,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhqaf_chunks\ayah_63.wav,بَلْ هُوَ مَا اسْتَعْجَلْتُمْ بِهِ رِيحٌ فِيهَا عَذَابٌ اَلِيمٌ,alAhqaf,63,Noura Ogbi,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_342.wav,إِنَّ اللَّهَ بِالنَّاسِ لَرَءُوفٌ رَحِيمٌ,alBaqara,342,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alQasas_chunks\ayah_107.wav,بَصَائِرَ لِلنَّاسِ وَهُدًى وَرَحْمَةً لَعَلَّهُمْ يَتَذَكَّرُونَ,alQasas,107,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_280.wav,وَمَنْ عَادَ فَيَنْتَقِمُ اللَّهُ مِنْهُ,alMaeda,280,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_130.wav,فَآمَنُوا فَمَتَّعْنَاهُمُو إِلَى حِينٍ,asSafat,130,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRaad_chunks\ayah_24.wav,يُدَبِّرُ اُلَامْرَ يُفَصِّلُ اُلَايَاتِ لَعَلَّكُمْ بِلِقَاءِ رَبِّكُمْ تُوقِنُونَ,arRaad,24,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_116.wav,وَلَيَعْلَمَنَّ اللَّهُ الَّذِينَ آمَنُوا وَلَيَعْلَمَنَّ الْمُنَافِقِينَ,alAnkabut,116,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRahman_chunks\ayah_40.wav,مُتَّكِئِينَ عَلَى فُرُشٍ بَطَائِنُهَا مِنِ اسْتَبْرَقٍ وَجَنَا الْجَنَّتَيْنِ دَانٍ,arRahman,40,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_1.wav,بَرَاءَةٌ مِنَ اللَّهِ وَرَسُولِهِ إِلَى الَّذِينَ عَاهَدْتُمْ مِنَ الْمُشْرِكِينَ,atTawbah,1,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_804.wav,وَاللَّهُ بِكُلِّ شَيْءٍ عَلِيمٌ,alBaqara,804,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNabaa_chunks\ayah_24.wav,جَزَاءً مِنْ رَبِّكَ عَطَاءً حِسَابًا,anNabaa,24,MIXED,MIXED
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHujurat_chunks\ayah_49.wav,إِنَّ الَّذِينَ يَغُضُّونَ أَصْوَاتَهُمْ عِنْدَ رَسُولِ اللَّهِ,alHujurat,49,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_272.wav,لَيْسَ عَلَى الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ جُنَاحٌ فِيمَا طَعِمُوا إِذَا مَا اتَّقَوْا وَآمَنُوا وَعَمِلُوا الصَّالِحَاتِ ثُمَّ اتَّقَوْا وَآمَنُوا ثُمَّ اتَّقَوْا وَأَحْسَنُوا,alMaeda,272,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_242.wav,وَلَوْ كَانُوا أُولِي قُرُبَا مِنْ بَعْدِ مَا تَبَيَّنَ لَهُمُو أَنَّهُمُو أَصْحَابُ الْجَحِيمِ,atTawbah,242,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Sad_chunks\ayah_79.wav,إِنَّ هَذَا لَرِزْقُنَا مَا لَهُ مِنْ نَفَادٍ,Sad,79,Hasnae Sbai,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_75.wav,وَعِنْدَهُ مَفَاتِحُ الْغَيْبِ لَا يَعْلَمُهَا إِلَّا هُوَ وَيَعْلَمُ مَا فِي الْبَرِّ وَالْبَحْرِ وَمَا تَسْقُطُ مِنْ وَرَقْةٍ اِلَّا يَعْلَمُهَا وَلَا حَبَّةٍ فِي ظُلُمَاتِ اِلَارْضِ وَلَا رَطْبٍ,alAnaam,75,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_47.wav,طه,Israe,47,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_237.wav,قَالَ الْمَلَأُ مِنْ قَوْمِ فِرْعَوْنَ إِنَّ هَذَا لَسَاحِرٌ عَلِيمٌ,alAaraf,237,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alQasas_chunks\ayah_121.wav,وَقَالُوا إِنَّا بِكُلٍّ كَافِرُونَ,alQasas,121,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_120.wav,سَخَّرْنَا مَعَ دَاوُودَ الْجِبَالَ يُسَبِّحْنَ وَالطَّيْرَ وَ,alAnbiyaa,120,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Fatir_chunks\ayah_28.wav,إِلَيْهِ يَصْعَدُ الْكَلِمُ الطَّيِّبُ,Fatir,28,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yasin_chunks\ayah_54.wav,فَالْيَوْمَ لَا تُظْلَمُ نَفْسٌ شَيْئًا وَلَا تُجْزَوْنَ إِلَّا مَا كُنْتُمْ تَعْمَلُونَ,Yasin,54,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yasin_chunks\ayah_31.wav,وَإِنْ كُلٌّ لَمَا جَمِيعٌ لَدَيْنَا مُحْضَرُونَ,Yasin,31,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_31.wav,وَاللَّهُ عَلِيمٌ حَكِيمٌ,anNour,31,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_136.wav,فَاسْتَجَبْنَا لَهُ وَنَجَّيْنَاهُ مِنَ الْغَمِّ,alAnbiyaa,136,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\adDariyat_chunks\ayah_10.wav,إِنَّهُمْ كَانُوا قَبْلَ ذَلِكَ مُحْسِنِينَ,adDariyat,10,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_50.wav,قَالَ فَمَنْ رَبُّكُمَا يَا مُوسَى,Taha,50,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Fatir_chunks\ayah_93.wav,كَذَلِكَ نَجْزِي كُلَّ كَفُورٍ,Fatir,93,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_46.wav,وَاذْكُرُوا إِذَ اَنْتُمْ قَلِيلٌ مُسْتَضْعَفُونَ فِي اِلَارْضِ تَخَافُونَ أَنْ يَتَخَطَّفَكُمُ النَّاسُ فَآوَاكُمْ وَأَيَّدَكُمْ بِنَصْرِهِ وَرَزَقَكُمْ مِنَ الطَّيِّبَاتِ لَعَلَّكُمْ تَشْكُرُونَ,alAnfal,46,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_57.wav,وَإِذْ بَوَّأْنَا لِإِبْرَاهِيمَ مَكَانَ الْبَيْتِ أَنْ لَا تُشْرِكْ بِي شَيْئًا وَطَهِّرْ بَيْتِيَ لِلطَّائِفِينَ وَالْقَائِمِينَ,alHajj,57,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_112.wav,إِلَّا الَّذِينَ تَابُوا مِنْ قَبْلِ أَنْ تَقْدِرُوا عَلَيْهِمْ فَاعْلَمُوا أَنَّ اللَّهَ غَفُورٌ رَحِيمٌ,alMaeda,112,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_19.wav,وَلِلنِّسَاءِ نَصِيبٌ مِمَّا تَرَكَ الْوَالِدَانِ وَالَاقْرَبُونَ مِمَّا قَلَّ مِنْهُ أَوْ كَثُرٍ,anNisaa,19,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_225.wav,يَوْمَ يَاتِي بَعْضُ آيَاتِ رَبِّكَ لَا يَنْفَعُ نَفْسًا اِيمَانُهَا لَمْ تَكُنَ امَنَتْ مِنْ قَبْلُ أَوْ كَسَبَتْ فِي إِيمَانِهَا خَيْرًا,alAnaam,225,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_58.wav,لَعَلِّيَ آتِيكُمْ مِنْهَا بِقَبَسٍ اَوَ اَجِدُ عَلَى النَّارِ هُدًى,Israe,58,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_161.wav,قُلِ اِنَّمَا اَلَايَاتُ عِنْدَ اللَّهِ وَمَا يُشْعِرُكُمْ أَنَّهَا إِذَا جَاءَتْ لَا يُومِنُونَ,alAnaam,161,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_234.wav,دِينًا قَيِّمًا مِلَّةَ إِبْرَاهِيمَ حَنِيفًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ,alAnaam,234,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_27.wav,قَالُوا يَا أَبَانَا إِنَّا ذَهَبْنَا نَسْتَبِقُ وَتَرَكَنَا يُوسُفَ عِنْدَ مَتَاعِنَا فَأَكَلَهُ اُلذِّيبُ,Yusuf,27,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Sad_chunks\ayah_25.wav,وَهَلَ اَتَاكَ نَبَأُ الْخَصْمِ إِذْ تَسَوَّرُوا الْمِحْرَابَ إِذْ دَخَلُوا عَلَى دَاوُودَ فَفَزِعَ مِنْهُمْ قَالُوا لَا تَخَفْ,Sad,25,Hasnae Sbai,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_301.wav,وَأَمَّا الَّذِينَ اسْتَنْكَفُوا وَاسْتَكْبَرُوا فَيُعَذِّبُهُمْ عَذَابًا اَلِيمًا وَلَا يَجِدُونَ لَهُمْ مِنْ دُونِ اللَّهِ وَلِيًّا وَلَا نَصِيرًا,anNisaa,301,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_24.wav,قُلْ لِلَّذِينَ كَفَرُوا سَتُغْلَبُونَ وَتُحْشَرُونَ إِلَى جَهَنَّمَ,alImran,24,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alKahf_chunks\ayah_17.wav,السَّاعَةَ لَا رَيْبَ فِيهَا إِذْ يَتَنَازَعُونَ بَيْنَهُمُو أَمْرَهُمْ فَقَالُوا ابْنُوا عَلَيْهِمْ بُنْيَانًا رَبُّهُمُو أَعْلَمُ بِهِمْ قَالَ الَّذِينَ غَلَبُوا عَلَى أَمْرِهِمْ,alKahf,17,Sheikh Ilyas Hajri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Ibrahim_chunks\ayah_22.wav,قَالُوا إِنَ اَنْتُمُو إِلَّا بَشَرٌ مِثْلُنَا,Ibrahim,22,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_393.wav,إِذْ تُصْعِدُونَ وَلَا تَلْوُونَ عَلَى أَحَدٍ وَالرَّسُولُ يَدْعُوكُمْ فِي أُخْرَاكُمْ فَأَثَابَكُمْ,alImran,393,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_190.wav,تَّقِينَ,alImran,190,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_51.wav,قَالَ رَبُّنَا الَّذِي أَعْطَى كُلَّ شَيْءٍ خَلْقَهُ ثُمَّ هَدَى,Taha,51,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_443.wav,حَقًّا عَلَى الْمُتَّقِينَ,alBaqara,443,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_57.wav,لَيْسَ عَلَيْكُمْ جُنَاحٌ اَنْ تَدْخُلُوا بُيُوتًا غَيْرَ مَسْكُونَةٍ فِيهَا مَتَاعٌ لَكُمْ,anNour,57,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_32.wav,فَامْسَحُوا بِوُجُوهِكُمْ وَأَيْدِيكُمْ مِنْهُ,alMaeda,32,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_227.wav,إِنَّا مُنْتَظِرُونَ,alAnaam,227,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhqaf_chunks\ayah_77.wav,فَلَمَّا قُضِيَ وَلَّوِا اِلَى قَوْمِهِمْ مُنْذِرِينَ,alAhqaf,77,Noura Ogbi,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_49.wav,أَفَلَا تُبْصِرُونَ,alAnkabut,49,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_156.wav,وَأَطِعْنَ اللَّهَ وَرَسُولَهُ,alAhzab,156,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_344.wav,وَقَطَّعْنَاهُمُ اُثْنَتَيْ عَشْرَةَ أَسْبَاطًا اُمَمَا,alAaraf,344,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_29.wav,وَآخِرُ دَعْوَاهُمُو أَنِ الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ,Yunus,29,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_524.wav,وَمَا عِنْدَ اللَّهِ خَيْرٌ لِّلَابْرَارِ,alImran,524,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_79.wav,سَلَامٌ عَلَى نُوحٍ فِي الْعَالَمِينَ,asSafat,79,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_2.wav,الم,alImran,2,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_294.wav,وَمَا تَفْعَلُوا مِنْ خَيْرٍ فَلَنْ تُكْ,alImran,294,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_140.wav,فَوَسْوَسَ إِلَيْهِ الشَّيْطَانُ,Taha,140,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_341.wav,تَبِعُوهُ لَعَلَّكُمْ تَهْتَدُونَ,alAaraf,341,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_478.wav,وَقَاتِلُوا فِي سَبِيلِ اللَّهِ الَّذِينَ يُقَاتِلُونَكُمْ وَلَا تَعْتَدُوا,alBaqara,478,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRaad_chunks\ayah_60.wav,لَوَ اَنَّ لَهُمْ مَا فِي اِلَارْضِ جَمِيعًا وَمِثْلَهُ مَعَهُ لَافْتَدَوْا بِهِ,arRaad,60,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_61.wav,وَأَحْسِنْ كَمَا أَحْسَنَ اللَّهُ إِلَيْكَ,alAnkabut,61,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_15.wav,وَخَلَقَنَا الْمُضْغَةَ عِظَامًا,alMuminun,15,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_120.wav,وَرَبُّكَ أَعْلَمُ بِالْمُفْسِدِينَ,Yunus,120,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHujurat_chunks\ayah_20.wav,إِنَّمَا الْمُومِنُونَ الَّذِينَ آمَنُوا بِاللَّهِ وَرَسُولِهِ,alHujurat,20,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_136.wav,وَلَقَدْ عَلِمَتِ الْجِنَّةُ إِنَّهُمْ لَمُحْضَرُونَ,asSafat,136,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_90.wav,فَنَادَتْهُ الْمَلَائِكَةُ وَهُوَ قَائِمٌ يُصَلِّي فِي الْمِحْرَابِ أَنَّ اللَّهَ يُبَشِّرُكَ,alImran,90,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_241.wav,قُلْ هَاتُوا بُرْهَانَكُمُو إِنْ كُنْتُمْ صَادِقِينَ,alBaqara,241,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_231.wav,وَمَنْ يَعْمَلْ مِنَ الصَّالِحَاتِ مِنْ ذَكَرٍ اَوُ ا۟نْثَى وَهُوَ مُومِنٌ فَأُولَئِكَ يَدْخُلُونَ الْجَنَّةَ وَلَا يُظْلَمُونَ نَقِيرًا,anNisaa,231,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_9.wav,إِنَّكَ لَا تَهْدِي مَنَ اَحْبَبْتِ,alAnkabut,9,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_726.wav,وَاعْلَمَ اَنَّ اللَّهَ عَزِيزٌ حَكِيمٌ,alBaqara,726,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_390.wav,مِنْكُمْ مَنْ يُرِيدُ الدُّنْيَا وَمِنْكُمْ مَنْ يُرِيدُ اُلَاخِرَةَ,alImran,390,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Houd_chunks\ayah_51.wav,لَامًا قَالَ سَلَامٌ فَمَا لَبِثَ أَنْ جَاءَ بِعِجْلٍ حَنِيذٍ فَلَمَّا رَءَا أَيْدِيَهُمْ لَا تَصِلُ إِلَيْهِ نَكِرَهُمْ وَأَوْجَسَ مِنْهُمْ خِيفَةً قَالُوا لَا تَخَفِ اِ,Houd,51,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_154.wav,قَالُوا لَبِثْنَا يَوْمًا اَوْ بَعْضَ يَوْمٍ,alMuminun,154,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_99.wav,إِنَّ رَبِّي بِكَيْدِهِنَّ عَلِيمٌ,Yusuf,99,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alQasas_chunks\ayah_39.wav,فَاسْتَغَاثَهُ الَّذِي مِنْ شِيعَتِهِ عَلَى الَّذِي مِنْ عَدُوِّهِ,alQasas,39,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_527.wav,أُولَئِكَ لَهُمُو أَجْرُهُمْ عِنْدَ رَبِّهِمْ,alImran,527,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_110.wav,وَلُوطًا اتَيْنَاهُ حُكْمًا وَعُلْمًا,alAnbiyaa,110,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_55.wav,وَإِنْ خِفْتُمْ عَيْلَةً فَسَوْفَ يُغْنِيكُمُ اللَّهُ مِنْ فَضْلِهِ إِنْ شَاءَ,atTawbah,55,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_4.wav,عَلَى الْعَرْشِ اسْتَوَى,Taha,4,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_29.wav,وَإِنْ كُنْتُمْ جُنُبًا فَاطَّهَّرُوا,alMaeda,29,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_394.wav,فَأَثَابَكُمْ غَمًّا بِغَمٍّ لِكَيْلَا تَحْزَنُوا عَلَى مَا فَاتَكُمْ وَلَا مَا أَصَابَكُمْ,alImran,394,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_294.wav,رَبَّنَا وَابْعَثْ فِيهِمْ رَسُولًا مِنْهُمْ يَتْلُوا عَلَيْهِمُو ءَايَاتِكَ وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَيُزَكِّيهِمْ,alBaqara,294,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_39.wav,أَجَعَلْتُمْ سِقَايَةَ الْحَاجِّ وَعِمَارَةَ الْمَسْجِدِ الْحَرَامِ كَمَنَ امَنَ بِاللَّهِ وَالْيَوْمِ اِلَاخِرِ وَجَاهَدَ فِي سَبِيلِ اللَّهِ,atTawbah,39,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_35.wav,الَّذِينَ يَقُولُونَ رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ النَّارِ,alImran,35,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_228.wav,يَعِدُهُمْ وَيُمَنِّيهِمْ وَمَا يَعِدُهُمُ الشَّيْطَانُ إِلَّا غُرُورًا أُولَئِكَ مَأْوَاهُمْ جَهَنَّمُ وَلَا يَجِدُونَ عَنْهَا مَحِيصًا,anNisaa,228,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_178.wav,اذْهَبُوا بِقَمِيصِي هَذَا فَأَلْقُوهُ عَلَى وَجْهِ أَبِي يَاتِ بَصِيرًا وَاتُونِي بِأَهْلِكُمُو أَجْمَعِينَ,Yusuf,178,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_110.wav,إِنَّكُمْ كُنْتُمْ قَوْمًا فَاسِقِينَ,atTawbah,110,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_298.wav,وَإِنَّهُ فِي اِلَاخِرَةِ لَمِنَ الصَّالِحِينَ,alBaqara,298,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_293.wav,يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَسْأَلُوا عَنَ اَشْيَاءَ انْ تُبْدَ لَكُمْ تَسُؤْكُمُ,alMaeda,293,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_69.wav,وَلَكُمْ فِي اِلَارْضِ مُسْتَقَرٌّ وَمَتَاعٌ إِلَى حِينٍ,alBaqara,69,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_268.wav,وَهُوَ خَيْرُ الْحَاكِمِينَ,Yunus,268,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_55.wav,وَلَا تَزَالُ تَطَّلِعُ عَلَى خَائِنَةٍ مِنْهُمُو إِلَّا قَلِيلًا مِنْهُمْ,alMaeda,55,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_33.wav,لَا يُسْأَلُ عَمَّا يَفْعَلْ وَهُمْ يَسْأَلُونَ,alAnbiyaa,33,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_47.wav,قَالَتْ مَا جَزَاءُ مَنَ اَرَادَ بِأَهْلِكَ سُوءًا اِلَّا أَنْ يُسْجَنَ أَوْ عَذَابُ اَلِيمٌ,Yusuf,47,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_145.wav,وَهُوَ الَّذِي أَنْشَأَكُمْ مِنْ نَفْسٍ وَاحِدَةٍ فَمُسْتَقَرٌّ وَمُسْتَوْدَعٌ قَدْ فَصَّلْنَا اَلَايَاتِ لِقَوْمٍ يَفْقَهُونَ وَهُوَ الَّذِي أَنْزَلَ مِنَ السَّمَاءِ,alAnaam,145,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_320.wav,وَاللَّهُ سَمِيعٌ عَلِيمٌ,alImran,320,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_117.wav,قَالَ لَا تَخَفْ نَجَوْتَ مِنَ الْقَوْمِ الظَّالِمِينَ,Israe,117,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNajm_chunks\ayah_37.wav,فَغَشَّاهَا مَا غَشَّى,anNajm,37,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_472.wav,فَآمِنُوا بِاللَّهِ وَرُسُلِهِ,alImran,472,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_76.wav,وَاللَّهُ يُرِيدُ أَنْ يَتُوبَ عَلَيْكُمْ,anNisaa,76,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_127.wav,وَمِنْ ثَمَرَاتِ النَّخِيلِ وَالَاعْنَابِ تَتَّخِذُونَ مِنْهُ سَكَرًا وَرِزْقًا حَسَنًا,anNahl,127,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_154.wav,يَا أَيُّهَا النَّاسُ قَدْ جَاءَتْكُمْ مَوْعِظَةٌ مِنْ رَبِّكُمْ وَشِفَاءٌ لِمَا فِي الصُّدُورِ وَهُدًى وَرَحْمَةٌ لِلْمُومِنِينَ,Yunus,154,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_298.wav,وَإِذَا قِيلَ لَهُمْ تَعَالَوِا اِلَى مَا أَنْزَلَ اللَّهُ وَإِلَى الرَّسُولِ قَالُوا حَسْبُنَا مَا وَجَدْنَا عَلَيْهِ آبَاءَنَا,alMaeda,298,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_267.wav,لَا يُحِبُّ اللَّهُ الْجَهْرَ بِالسُّوءِ مِنَ الْقَوْلِ إِلَّا مَنْ ظُلِمَ وَكَانَ اللَّهُ سَمِيعًا عَلِيمًا إِنْ تُبْدُوا خَيْرًا اَوْ تُخْفُوهُ أَوْ تَعْفُوا عَنْ سُوءٍ فَإِنَّ اللَّهَ كَانَ عَفُوًّا قَدِيرًا,anNisaa,267,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alQasas_chunks\ayah_8.wav,وَيَسْتَحْيِي نِسَاءَهُمُ,alQasas,8,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_157.wav,يَكَادُونَ يَسْطُونَ بِالَّذِينَ يَتْلُونَ عَلَيْهِمُو آيَاتِنَا,alHajj,157,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRaad_chunks\ayah_62.wav,وَأَمَّا مَا يَنْفَعُ النَّاسَ فَيَمْكُثُ فِي اِلَارْضِ,arRaad,62,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Mariam_chunks\ayah_13.wav,تَسَّاقَطْ عَلَيْكِ رُطَبًا جَنِيًّا فَكُلِي وَاشْرَبِي وَقَرِّي عَيْنًا فَإِمَّا تَرَيِنَّ مِنَ الْبَشَرِ أَحَدًا فَقُولِي إِنِّي نَذَرْتُ لِلرَّحْمَنِ صَوْمًا فَلَنُ ا۟كَلِّمَ الْيَوْمَ إِنْ,Mariam,13,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_478.wav,وَلِلَّهِ مِيرَاثُ السَّمَاوَاتِ وَالَارْضِ,alImran,478,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Mariam_chunks\ayah_48.wav,لِتُبَشِّرَ بِهِ الْمُتَّقِينَ وَتُنذِرَ بِهِ قَوْمًا لُدًّا وَكَمَ اَهْلَكْنَا قَبْلَهُمْ مِنْ قَرْنٍ هَلْ تُحِسُّ مِنْهُمْ مِنَ اَحَدٍ اَوْ تَسْمَعُ لَهُمْ رِكْزًا,Mariam,48,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRahman_chunks\ayah_53.wav,فِيهِنَّ خَيْرَاتٌ حِسَانٌ فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ,arRahman,53,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_58.wav,وَلَئِنْ لَمْ يَفْعَلْ مَا ءَامُرُهُ لَيُسْجَنَنَّ وَلَيَكُونًا مِنَ الصَّاغِرِينَ,Yusuf,58,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_183.wav,أَتَقُولُونَ عَلَى اللَّهِ مَا لَا تَعْلَمُونَ,Yunus,183,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_106.wav,وَتَرَكْنَا عَلَيْهِ فِي اِلَاخِرِينَ سَلَامٌ عَلَى إِبْرَاهِيمَ,asSafat,106,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_807.wav,وَلَا تَكْتُمُوا الشَّهَادَةَ,alBaqara,807,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_21.wav,قُلِ اِنِّيَ أَخَافُ إِنْ عَصَيْتُ رَبِّي عَذَابَ يَوْمٍ عَظِيمٍ مَنْ يُصْرَفْ عَنْهُ يَوْمَئِذٍ فَقَدْ رَحِمَهُ وَذَلِكَ الْفَوْزُ الْمُبِينُ,alAnaam,21,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_278.wav,كُنْتُمْ خَيْرَ أُمَّةٍ اخْرِجَتْ لِلنَّاسِ تَامُرُونَ بِالْمَعْرُوفِ وَتَنْهَوْنَ عَنِ الْمُنْكَرِ وَتُومِنُونَ بِاللَّهِ,alImran,278,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_499.wav,لَا يَحْسِبَنَّ الَّذِينَ يَفْرَحُونَ بِمَا أَتَوْا وَيُحِبُّونَ أَنْ يُحْمَدُوا بِمَا لَمْ يَفْعَلُوا فَلَا تَحْسِبَنَّهُمْ بِمَفَازَةٍ مِنَ الْعَذَابِ وَلَهُمْ عَذَابٌ اَلِيمٌ,alImran,499,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_210.wav,وَأُولَئِكَ هُمُ الْكَاذِبُونَ,anNahl,210,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_144.wav,وَأُولُوا اُلَارْحَامِ بَعْضُهُمُو أَوْلَى بِبَعْضٍ فِي كِتَابِ اللَّهِ,alAnfal,144,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yasin_chunks\ayah_86.wav,قُلْ يُحْيِيهَا الَّذِي أَنْشَأَهَا أَوَّلَ مَرَّةٍ وَهُوَ بِكُلِّ خَلْقٍ عَلِيمٌ,Yasin,86,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_26.wav,أَوْ كَصَيِّبٍ مِنَ السَّمَاءِ فِيهِ ظُلُمَاتٌ وَرَعْدٌ وَبَرْقٌ,alBaqara,26,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Houd_chunks\ayah_45.wav,عْمَرَكُمْ فِيهَا فَاسْتَغْفِرُوهُ ثُمَّ تُوبُوا إِلَيْهِ إِنَّ رَبِّي قَرِيبٌ مُجِيبٌ قَالُوا يَا صَالِحُ قَدْ كُنتَ فِينَا مَرْجُوًّا قَبْلَ هَذَا أَتَنْهَانَا أَنْ نَعْبُدَ مَا يَ,Houd,45,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMulk_chunks\ayah_34.wav,إِنَّهُ بِكُلِّ شَيْءٍ بَصِيرٌ,alMulk,34,MIXED,MIXED
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_15.wav,وَاللَّهُ يَعْلَمُ مَا فِي قُلُوبِكُمْ,alAhzab,15,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_140.wav,كَذَلِكَ نُصَرِّفُ اُلَايَاتِ لِقَوْمٍ يَشْكُرُونَ,alAaraf,140,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_71.wav,قُلْ فَلِمَ يُعَذِّبُكُمْ بِذُنُوبِكُمْ,alMaeda,71,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_383.wav,سَنُلْقِي فِي قُلُوبِ الَّذِينَ كَفَرُوا الرُّعْبَ بِمَا أَشْرَكُوا بِاللَّهِ مَا لَمْ يُنَزِّلْ بِهِ سُلْطَانًا,alImran,383,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_10.wav,وَأُولَئِكَ هُمُ الْفَاسِقُونَ,anNour,10,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_105.wav,وَلَكِنْ تَعْمَى الْقُلُوبُ الَّتِي فِي الصُّدُورِ,alHajj,105,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_493.wav,وَأَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلَّهِ,alBaqara,493,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_99.wav,كَدَأْبِ آلِ فِرْعَوْنَ وَالَّذِينَ مِنْ قَبْلِهِمْ كَذَّبُوا بِآيَاتِ رَبِّهِمْ فَأَهْلَكْنَاهُمْ بِذُنُوبِهِمْ,alAnfal,99,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_91.wav,يَاكُلُهُنَّ سَبْعٌ عِجَافٌ وَسَبْعِ سُنْبُلَاتٍ خُضْرٍ وَأُخَرَ يَابِسَاتٍ,Yusuf,91,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_643.wav,وَأَنْ تَعْفُوا أَقْرَبُ لِلتَّقْوَى,alBaqara,643,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_646.wav,حَافِظُوا عَلَى الصَّلَوَاتِ وَالصَّلَاةِ الْوُسْطَى وَقُومُوا لِلَّهِ قَانِتِينَ,alBaqara,646,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_64.wav,وَقَالَ اَلَاخَرُ إِنِّيَ أَرَانِيَ أَحْمِلُ فَوْقَ رَأَسِي خُبْزًا تَاكُلُ الطَّيْرُ مِنْهُ,Yusuf,64,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_166.wav,الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ لَهُمُ الْبُشْرَى فِي الْحَيَاةِ الدُّنْيَا وَفِي اِلَاخِرَةِ,Yunus,166,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_80.wav,عَالِمُ الْغَيْبِ لَا يَعْزُبُ عَنْهُ مِثْقَالُ ذَرَّةٍ فِي السَّمَاوَاتِ وَلَا فِي اِلَارْضِ,alAhzab,80,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_216.wav,وَلَبِيسَ مَا شَرَوْا بِهِ أَنْفُسَهُمْ,alBaqara,216,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_89.wav,فَرَاغَ إِلَى آلِهَتِهِمْ فَقَالَ أَلَا تَاكُلُونَ مَا لَكُمْ لَا تَنْطِقُونَ,asSafat,89,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_10.wav,لَا يَسْمَعُونَ إِلَى الْمَلَإِ اِلَاعْلَى وَيُقْذَفُونَ مِنْ كُلِّ جَانِبٍ,asSafat,10,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_314.wav,إِذْ قَالَ اللَّهُ يَا عِيسَى ابْنَ مَرْيَمَ اذْكُرْ نِعْمَتِي عَلَيْكَ وَعَلَى وَالِدَتِكَ إِذَا اَيَّدْتُّكَ بِرُوحِ الْقُدُسِ تُكَلِّمُ النَّاسَ فِي الْمَهْدِ وَكَهْلًا,alMaeda,314,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_64.wav,وَالَّذِينَ كَفَرُوا إِلَى جَهَنَّمَ يُحْشَرُونَ,alAnfal,64,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_448.wav,بَلَ اَحْيَاءٌ عِنْدَ رَبِّهِمْ يُرْزَقُونَ,alImran,448,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRaad_chunks\ayah_51.wav,كَذَلِكَ أَرْسَلْنَاكَ فِي أُمَّةٍ قَدْ خَلَتْ مِنْ قَبْلِهَا أُمَمٌ,arRaad,51,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_142.wav,وَالَّتِي أَحْصَنَتْ فَرْجَهَا فَنَفَخْنَا فِيهِ مِنْ رُوحِنَا وَجَعَلْنَاهَا وَابْنَهَا آيَةً لِلْعَالَمِينَ,alAnbiyaa,142,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alWaqia_chunks\ayah_21.wav,فِي سَمُومٍ وَحَمِيمٍ وَظِلٍّ مِنْ يَحْمُومٍ لَا بَارِدٍ وَلَا كَرِيمٍ,alWaqia,21,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_53.wav,وَاللَّهُ غَفُورٌ رَحِيمٌ,atTawbah,53,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRahman_chunks\ayah_41.wav,فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ,arRahman,41,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Fatir_chunks\ayah_12.wav,وَإِنْ يُكَذِّبُوكَ فَقَدْ كُذِّبَتْ رُسُلٌ مِنْ قَبْلِكَ,Fatir,12,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNabaa_chunks\ayah_2.wav,كَلَّا,anNabaa,2,MIXED,MIXED
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_582.wav,إِنَّ اللَّهَ يُحِبُّ التَّوَّابِينَ وَيُحِبُّ الْمُتَطَهِّرِينَ,alBaqara,582,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alKahf_chunks\ayah_8.wav,لَى قُلُوبِهِمُو إِذْ قَامُوا فَقَالُوا رَبُّنَا رَبُّ السَّمَاوَاتِ وَالَارْضِ لَنْ نَدْعُوَا مِنْ دُونِهِ إِلَهًا لَقَدْ قُلْنَا إِذًا شَطَطًا هَؤُلَا,alKahf,8,Sheikh Ilyas Hajri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_69.wav,ثُمَّ إِنَّ مَرْجِعَهُمْ لَإِلَى الْجَحِيمِ,asSafat,69,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_21.wav,وَاتَّقُوا اللَّهَ,alMaeda,21,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_161.wav,وَمَا كَانَ لِمُومِنٍ وَلَا مُومِنَةٍ اِذَا قَضَى اللَّهُ وَرَسُولُهُ أَمْرًا اَنْ تَكُونَ لَهُمُ الْخِيَرَةُ مِنَ اَمْرِهِمْ,alAhzab,161,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_199.wav,ثُمَّ بَعَثْنَا مِنْ بَعْدِهِمْ مُوسَى وَهَارُونَ إِلَى فِرْعَوْنَ وَمَلَئِهِ بِآيَاتِنَا فَاسْتَكْبَرُوا وَكَانُوا قَوْمًا مُجْرِمِينَ,Yunus,199,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_82.wav,هَارُونَ أَخِي,Israe,82,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_58.wav,فَاطَّلَعَ فَرَآهُ فِي سَوَاءِ الْجَحِيمِ,asSafat,58,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_96.wav,وَقَالَ الْمَلِكُ اُيتُونِي بِهِ,Yusuf,96,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_71.wav,إِنَّمَا مَثَلُ الْحَيَاةِ الدُّنْيَا كَمَاءٍ اَنْزَلْنَاهُ مِنَ السَّمَاءِ,Yunus,71,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\adDariyat_chunks\ayah_15.wav,وَفِي أَنْفُسِكُمْ أَفَلَا تُبْصِرُونَ,adDariyat,15,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_14.wav,إِنَّ رَبَّكَ عَلِيمٌ حَكِيمٌ,Yusuf,14,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_741.wav,كَمَثَلِ جَنَّةٍ بِرُبُوَةٍ اَصَابَهَا وَابِلٌ فَآتَتُ ا۟كْلَهَا ضِعْفَيْنِ فَإِنْ لَمْ يُصِبْهَا وَابِلٌ فَطَلٌ,alBaqara,741,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_460.wav,فَلَا تَخَافُوهُمْ وَخَافُونِ إِنْ كُنْتُمْ مُومِنِينَ,alImran,460,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_431.wav,وَءَاتَى الْمَالَ عَلَى حُبِّهِ ذَوِي الْقُرْبَى وَالْيَتَامَى وَالْمَسَاكِينَ وَابْنَ السَّبِيلِ وَالسَّائِلِينَ وَفِي الرِّقَابِ وَأَقَامَ الصَّلَاةِ,alBaqara,431,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_369.wav,شَوْلِي,alBaqara,369,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhqaf_chunks\ayah_14.wav,أَمْ يَقُولُونَ اَفْتَرَاهُ,alAhqaf,14,Noura Ogbi,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_176.wav,هُوَ الَّذِي جَعَلَ لَكُمُ اللَّيْلَ لِتَسْكُنُوا فِيهِ وَالنَّهَارَ مُبْصِرًا,Yunus,176,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_18.wav,وَلَقَدْ مَكَ,alAaraf,18,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRahman_chunks\ayah_5.wav,وَالسَّمَاءَ رَفَعَهَا وَوَضَعَ الْمِيزَانَ أَلَّا تَطْغَوْا فِي الْمِيزَانِ وَأَقِيمُوا الْوَزْنَ بِالْقِسْطِ وَلَا تُخْسِرُوا الْمِيزَانَ,arRahman,5,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_16.wav,إِنَّهُ يَبْدَأُ الْخَلْقَ ثُمَّ يُعِيدُهُ لِيَجْزِيَ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ بِالْقِسْطِ,Yunus,16,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alGhachiya_chunks\ayah_24.wav,تِسْقَى مِنْ عِينٍ انِيَةٍ,alGhachiya,24,Ramlah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_225.wav,تَدَ,alImran,225,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_61.wav,فَكُلُوا مِنْهَا وَأَطْعِمُوا الْبَائِسَ الْفَقِيرَ,alHajj,61,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alWaqia_chunks\ayah_43.wav,فَلَوْلَا إِنْ كُنْتُمْ غَيْرَ مَدِينِينَ تَرْجِعُونَهَا إِنْ كُنْتُمْ صَادِقِينَ,alWaqia,43,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_301.wav,حَرْثَ قَوْمٍ ظَلَمُوا أَنْفُسَهُمْ فَأَهْلَكَتْهُ,alImran,301,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_518.wav,اُلثَّوَابِ,alImran,518,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_37.wav,جَاءَتْهُمُ السَّاعَةُ بَغْتَةً قَالُوا يَاحَسْرَتَنَا عَلَى مَا فَرَّطْنَا فِيهَا وَهُمْ يَحْمِلُونَ أَوْزَارَهُمْ عَلَى ظُهُورِهِمْ أَلَا سَاءَ مَا يَزِرُونَ,alAnaam,37,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Fatir_chunks\ayah_51.wav,إِنْ يَشَأْ يُذْهِبْكُمْ وَيَاتِ بِخَلْقٍ جَدِيدٍ,Fatir,51,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_63.wav,حَتَّى إِذَا كُنْتُمْ فِي الْفُلْكِ وَجَرَيْنَ بِهِمْ بِرِيحٍ طَيِّبَةٍ وَفَرِحُوا بِهَا جَاءَتْهَا رِيحٌ عَاصِفٌ,Yunus,63,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_51.wav,إِنَّ اللَّهَ يُدْخِلُ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ جَنَّاتٍ تَجْرِي مِنْ تَحْتِهَا اَلَانْهَارُ,alHajj,51,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_359.wav,هَذَا بَيَانٌ لِلنَّاسِ وَهُدًى وَمَوْعِظَةٌ لِلْمُتَّقِينَ,alImran,359,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_2.wav,مَا جَعَلَ اللَّهُ لِرَجُلٍ مِنْ قَلْبَيْنِ فِي جَوْفِهِ,alAhzab,2,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_2.wav,بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ أَتَى أَمْرُ اللَّهِ فَلَا تَسْتَعْجِلُوهُ,anNahl,2,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_11.wav,دُحُورًا,asSafat,11,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_71.wav,وَجَعَلْنَا ابْنَ مَرْيَمَ وَأُمَّهُ آيَةٌ,alMuminun,71,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_93.wav,الَّذِينَ يَبْخَلُونَ وَيَامُرُونَ النَّاسَ بِالْبُخْلِ وَيَكْتُمُونَ مَا آتَاهُمُ اللَّهُ مِنْ فَضْلِهِ,anNisaa,93,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_138.wav,وَكَيْفَ يُحَكِّمُونَكَ وَعِنْدَهُمُ التَّوْرَاةُ فِيهَا حُكْمُ اللَّهِ ثُمَّ يَتَوَلَّوْنَ مِنْ بَعْدِ ذَلِكَ,alMaeda,138,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_110.wav,أَفَطَالَ عَلَيْكُمُ الْعَهْدُ أَمَ اَرَدْتُمُا أَنْ يَحِلَّ عَلَيْكُمْ غَضُبٌ مِنْ رَبِّكُمْ فَأَخْلَفْتُمْ مَوْعِدِي,Taha,110,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_123.wav,وَلَقَدْ كَانُوا عَاهَدُوا اللَّهَ مِنْ قَبْلُ لَا يُوَلُّونَ اَلَادْبَارَ,alAhzab,123,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_12.wav,ثُمَّ نُخْرِجُكُمْ طِفْلًا ثُمَّ لِتَبْلُغُوا أَشُدَّكُمْ,alHajj,12,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_305.wav,إِلَهًا وَاحِدًا وَنَحْنُ لَهُ مُسْلِمُونَ,alBaqara,305,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_72.wav,يَا صَاحِبَيِ السِّجْنِ آرْبَابٌ مُتَفَرِّقُونَ خَيْرٌ اَمِ اِللَّهُ الْوَاحِدُ الْقَهَّارُ,Yusuf,72,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_150.wav,وَنَحْشُرُهُ يَوْمَ الْقِيَامَةِ أَعْمَى,Taha,150,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_52.wav,وَمِنْ رَحْمَتِهِ جَعَلَ لَكُمُ اللَّيْلَ وَالنَّهَارَ لِتَسْكُنُوا فِيهِ,alAnkabut,52,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_22.wav,وَاذْكُرْ فِي الْكِتَابِ مَرْيَمَ إِذِ اِنْتَبَذَتْ مِنَ اَهْلِهَا مَكَانًا شَرَقِيًّا,Israe,22,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yasin_chunks\ayah_16.wav,قَالُوا طَائِرُكُمْ مَعَكُمُو أَيِنْ ذُكِّرْتُمْ,Yasin,16,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_442.wav,وَإِمَّا يَنْزَغَنَّكَ مِنَ الشَّيْطَانِ نَزْغٌ فَاسْتَعِذْ بِاللَّهِ,alAaraf,442,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_130.wav,قُلَ اَبِاللَّهِ وَآيَاتِهِ وَرَسُولِهِ كُنْتُمْ تَسْتَهْزِئُونَ,atTawbah,130,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_108.wav,وَاللَّهُ خَلَقَ كُلَّ دَابَّةٍ مِنْ مَاءٍ,anNour,108,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRaad_chunks\ayah_33.wav,وَإِنَّ رَبَّكَ لَذُو مَغْفِرَةً لِلنَّاسِ عَلَى ظُلْمِهِمْ,arRaad,33,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_21.wav,وَمَا كُنَّا عَنِ اِلْخَلْقِ غَافِلِينَ,alMuminun,21,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_80.wav,وَاحْلُلْ عَقْدَةً مِنْ لِسَانِي يَفْقَهُوا قَوْلِي,Israe,80,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMutafifin_chunks\ayah_26.wav,وَإِذَا رَأُوهُمْ قَالُوا إِنَّ هَؤُلَاءِ لَضَالُّونَ,alMutafifin,26,Assiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_129.wav,وَيَوْمَ نَحْشُرُهُمْ كَأَنْ لَمْ يَلْبَثُوا إِلَّا سَاعَةً مِنَ النَّهَارِ يَتَعَارَفُونَ بَيْنَهُمْ,Yunus,129,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_130.wav,أَلَمْ تَرَ إِلَى الَّذِينَ يَزْعُمُونَ أَنَّهُمُو آمَنُوا بِمَا أُنْزِلَ إِلَيْكَ وَمَا أُنْزِلَ مِنْ قَبْلِكَ,anNisaa,130,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_55.wav,يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَقُولُوا قَوْلًا سَدِيدًا يَصْلِحْ لَكُمُو أَعْمَالَكُمْ وَيَغْفِرْ لَكُمْ ذُنُوبَكُمْ,alAhzab,55,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_46.wav,قُلِ اِنَّمَا عِلْمُهَا عِنْدَ اللَّهِ,alAhzab,46,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Sad_chunks\ayah_15.wav,أُولَئِكَ اَلَاحْزَابُ,Sad,15,Hasnae Sbai,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_236.wav,وَمَنَ اَوْفَى بِعَهْدِهِ مِنَ اللَّهِ,atTawbah,236,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_101.wav,قُلِ اللَّهُ يَبْدَأُ الْخَلْقَ ثُمَّ يُعِيدُهُ,Yunus,101,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_110.wav,وَإِذْ قَالَتْ طَائِفَةٌ مِنْهُمْ يَا أَهْلَ يَثْرِبَ لَا مَقَامَ لَكُمْ فَارْجِعُوا,alAhzab,110,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_454.wav,سْتَكْبِرُونَ عَنْ عِبَادَتِهِ وَيُسَبِّحُونَهُ وَلَهُ يَسْجُدُونَ,alAaraf,454,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_185.wav,سَيُصُيبُ الَّذِينَ كَفَرُوا مِنْهُمْ عَذَابٌ اَلِيمٌ,atTawbah,185,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_237.wav,قُلَ اَغَيْرَ اللَّهِ أَبْغِي رَبًّا وَهُوَ رَبُّ كُلِّ شَيْءٍ,alAnaam,237,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_69.wav,فَسِيرُوا فِي اِلَارْضِ فَانْظُرُوا كَيْفَ كَانَ عَاقِبَةُ الْمُكَذِّبِينَ,anNahl,69,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_114.wav,أَلَمْ تَرَ إِلَى الَّذِينَ يُزَكُّونَ أَنْفُسَهُمْ بَلِ اللَّهُ يُزَكِّي مَنْ يَشَاءُ وَلَا يُظْلَمُونَ فَتِيلًا,anNisaa,114,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_15.wav,وَتَرَى اَلَارْضَ هَامِدَةً فَإِذَا أَنْزَلْنَا عَلَيْهَا الْمَاءَ اهْتَزَّتْ وَرَبَتْ,alHajj,15,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_247.wav,أُولَئِكَ مَا كَانَ لَهُمُو أَنْ يَدْخُلُوهَا إِلَّا خَائِفِينَ,alBaqara,247,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_22.wav,وَأَنْزَلْنَا مِنَ السِّمَاءِ مَاءً بِقَدَرٍ فَأَسْكَنَّاهُ فِي اِلَارْضِ,alMuminun,22,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_118.wav,أَمْ لَهُمْ نَصِيبٌ مِنَ الْمُلْكِ فَإِذًا لَا يُوتُونَ النَّاسَ نَقِيرًا أَمْ يَحْسُدُونَ النَّاسَ عَلَى مَا آتَاهُمُ اللَّهُ مِنْ فَضْلِهِ,anNisaa,118,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alWaqia_chunks\ayah_24.wav,وَكَانُوا يَقُولُونَ أَيِذَا مِتْنَا وَكُنَّا تُرَابًا وَعِظَامًا اِنَّا لَمَبْعُوثُونَ أَوَ آبَاؤُنَا اَلَاوَّلُونَ,alWaqia,24,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Ibrahim_chunks\ayah_63.wav,إِنَّ الظَّالِمِينَ لَهُمْ عَذَابٌ اَلِيمٌ,Ibrahim,63,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHujurat_chunks\ayah_18.wav,قُلْ لَا تَمُنُّوا عَلَيَّ إِسْلَامَكُمْ,alHujurat,18,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_35.wav,يَا أَيُّهَا الَّذِينَ آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا,alAhzab,35,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Mariam_chunks\ayah_26.wav,هُمْ وَمَا يَعْبُدُونَ مِنْ دُونِ اللَّهِ وَهَبْنَا لَهُ إِسْحَاقَ وَيَعْقُوبَ وَكُلًّا جَعَلْنَا نَبِيئًا وَوَهَبْنَا لَهُمْ مِنْ رَحْمَتِنَا وَجَعَلْنَا لَهُمْ لِسَانَ صِدْقٍ عَلِيًّا,Mariam,26,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_133.wav,إِنَّ رَحْمَتَ اللَّهِ قَرِيبٌ مِنَ الْمُحْسِنِينَ,alAaraf,133,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alQasas_chunks\ayah_60.wav,قَالَتِ اِنَّ أَبِي يَدْعُوكَ لِيَجْزِيَكَ أَجْرَ مَا سَقَيْتَ لَنَا,alQasas,60,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_83.wav,وَالَّذِينَ هُمْ بِرَبِهِمْ لَا يُشْرِكُونَ,alMuminun,83,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Fatir_chunks\ayah_74.wav,وَالَّذِي أَوْحَيْنَا إِلَيْكَ مِنَ الْكِتَابِ هُوَ الْحَقُّ مُصَدِّقًا لِمَا بَيْنَ يَدَيْهِ,Fatir,74,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_23.wav,إِنَّ الَّذِينَ لَا يَرْجُونَ لِقَاءَنَا وَرَضُوا بِالْحَيَاةِ الدُّنْيَا وَاطْمَأَنُّوا بِهَا وَالَّذِينَ هُمْ عَنَ ايَاتِنَا غَافِلُونَ أُولَئِكَ,Yunus,23,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_73.wav,يَغْفِرُ لِمَنْ يَشَاءُ وَيُعَذِّبُ مَنْ يَشَاءُ,alMaeda,73,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_210.wav,وَلَا تَهِنُوا فِي اِبْتِغَاءِ الْقَوْمِ إِنْ تَكُونُوا تَالَمُونَ فَإِنَّهُمْ يَالَمُونَ كَمَا تَعْلَمُونَ وَتَرْجُونَ مِنَ اللَّهِ مَا لَا يَرْجُونَ وَكَانَ اللَّهُ عَلِيمًا حَكِيمًا,anNisaa,210,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_96.wav,وَلَقَدَ أَوْحَيْنَا إِلَى مُوسَى أَنِ اسْرِ بِعِبَادِي فَاضْرِبْ لَهُمْ طَرِيقًا,Taha,96,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMulk_chunks\ayah_18.wav,فَكَذَّبْنَا وَقُلْنَا مَا نَزَّلَ اللَّهُ مِنْ شَيْءٍ اِنَ اَنْتُمُو إِلَّا فِي ضَلَالٍ كَبِيرٍ,alMulk,18,MIXED,MIXED
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_71.wav,الْحَمْدُ لِلَّهِ الَّذِي لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي اِلَارْضِ,alAhzab,71,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_378.wav,وَلَنَبْلُوَنَّكُمْ بِشَيْءٍ مِنَ الْخَوْفِ وَالْجُوعِ وَنَقْصٍ مِنَ اَلَامْوَالِ وَالَانفُسِ وَالثَّمَرَاتِ,alBaqara,378,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_88.wav,وَالْمَلَائِكَةُ وَهُمْ لَا يَسْتَكْبِرُونَ يَخَافُونَ رَبَّهُمْ مِنْ فَوْقِهِمْ وَيَفْعَلُونَ مَا يُومَرُونَ,anNahl,88,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_445.wav,إِنَّ اللَّهَ سَمِيعٌ عَلِيمٌ,alBaqara,445,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_132.wav,وَاعْبُدُوهُ,alAnkabut,132,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_46.wav,قُلَ اَرَايْتُمُو إِنْ جَعَلَ اللَّهُ عَلَيْكُمُ اللَّيْلَ سَرْمَدًا,alAnkabut,46,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_103.wav,أَمْ تَسْأَلُهُمْ خَرْجًا فَخَرَاجُ رَبِّكَ خَيْرٌ,alMuminun,103,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_150.wav,قَالَ يَا قَوْمِ اعْبُدُوا اللَّهَ مَا لَكُمْ مِنِ اِلَهٍ غَيْرُهُ,alAaraf,150,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Houd_chunks\ayah_29.wav,ءَكِ وَيَا سَمَاءُ اَقْلِعِي وَغِيضَ اَلْمَاءُ وَقُضِيَ اَلَامْرُ وَاسْتَوَتْ عَلَى اَلْجُودِيِّ وَقِيلَ بُعْدًا لِّلْقَوْمِ اِلظَّالِمِينَ وَنَادَى نُوحٌ رَّبَّهُ فَقَالَ رَبِّ إِنَّ اَبْنِي مِنَ اَهْلِي وَإِنَّ وَعْ,Houd,29,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_118.wav,وَالسَّارِقُ وَالسَّارِقَةُ فَاقْطَعُوا أَيْدِيَهُمَا جَزَاءً بِمَا كَسَبَا نَكَالًا مِنَ اللَّهِ,alMaeda,118,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_86.wav,وَلَا تَكُونُوا كَالَّذِينَ خَرَجُوا مِنْ دِيَارِهِمْ بَطَرًا وَرِئَاءَ النَّاسِ وَيَصُدُّونَ عَنْ سَبِيلِ اللَّهِ,alAnfal,86,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_451.wav,يَسْتَبْشِرُونَ بِنِعْمَةٍ مِنَ اللَّهِ وَفَضْلٍ وَأَنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُومِنِينَ,alImran,451,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_169.wav,فَمَا لَكُمْ فِي الْمُنَافِقِينَ فِئَتَيْنِ وَاللَّهُ أَرْكَسَهُمْ بِمَا كَسَبُوا,anNisaa,169,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_440.wav,فَمَنِ اعْتَدَى بَعْدَ ذَلِكَ فَلَهُ عَذَابٌ اَلِيمٌ,alBaqara,440,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_50.wav,أُولَئِكَ هُمُ الْخَاسِرُونَ,alBaqara,50,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Ibrahim_chunks\ayah_68.wav,قُلْ لِعِبَادِيَ الَّذِينَ آمَنُوا يُقِيمُوا الصَّلَاةَ وَيُنْفِقُوا مِمَّا رَزَقْنَاهُمْ سِرًّا وَعَلَانِيَةً,Ibrahim,68,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_94.wav,أَفَغَيْرَ اللَّهِ تَتَّقُونَ,anNahl,94,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_87.wav,لِكُلِّ نَبَإٍ مُسْتَقَرٌّ وَسَوْفَ تَعْلَمُونَ,alAnaam,87,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alKahf_chunks\ayah_19.wav,قُلْ رَبِّيَ أَعْلَمُ بِعِدَّتِهِمْ مَا يَعْلَمُهُمُو إِلَّا قَلِيلٌ فَلَا تُمَارِ فِيهِمُو إِلَّا مِرَاءً ظَاهِرًا وَلَا تَسْتَفْتِ فِيهِمْ,alKahf,19,Sheikh Ilyas Hajri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_12.wav,إِنَّ اللَّهَ غَفُورٌ رَحِيمٌ,atTawbah,12,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_531.wav,هَلْ يَنْظُرُونَ إِلَّا أَنْ يَاتِيَهُمُ اللَّهُ فِي ظُلَلٍ مِنَ الْغَمَامِ وَالْمَلَائِكَةُ وَقُضِيَ اَلَامْرُ,alBaqara,531,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yasin_chunks\ayah_77.wav,إِنَّا نَعْلَمُ مَا يُسِرُّونَ وَمَا يُعْلِنُونَ,Yasin,77,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_293.wav,إِنَّ الَّذِينَ كَفَرُوا وَظَلَمُوا لَمْ يَكُنِ اللَّهُ لِيَغْفِرَ لَهُمْ وَلَا لِيَهْدِيَهُمْ طَرِيقًا إِلَّا طَرِيقَ جَهَنَّمَ خَالِدِينَ فِيهَا أَبَدًا وَكَانَ ذَلِكَ عَلَى اللَّهِ يَسِيرًا يَا أَيُّهَا النَّاسُ قَدْ جَاءَكُمُ اُلرَّسُولُ بِالْحَقِّ مِن رَّبِّكُمْ,anNisaa,293,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_172.wav,وَلَا تُصَلِّ عَلَى أَحَدٍ مِنْهُمْ مَاتَ أَبَدًا وَلَا تَقُمْ عَلَى قَبْرِهِ,atTawbah,172,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_198.wav,فَأُولَئِكَ عَسَى اللَّهُ أَنْ يَعْفُوَ عَنْهُمْ وَكَانَ اللَّهُ عَفُوًّا غَفُورًا,anNisaa,198,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_77.wav,وَأَلْقِ مَا فِي يَمِينِكَ تَلَقَّفْ مَا صَنَعُوا,Taha,77,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_243.wav,قَالُوا يَا مُوسَى إِمَّا أَنْ تُلْقِيَ وَإِمَّا أَنْ نَكُونَ نَحْنُ الْمُلْقِينَ,alAaraf,243,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_570.wav,وَلَوْ شَاءَ اللَّهُ لَأَعْنَتَكُمْ,alBaqara,570,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_58.wav,وَآتَيْنَاهُ مِنَ الْكُنُوزِ مَا إِنَّ مَفَاتِحَهُ لَتَنُوءُ بِالْعُصْبَةِ أُولِي الْقُوَّةِ,alAnkabut,58,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_84.wav,وَبَشِّرِ الْمُحْسِنِينَ,alHajj,84,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_96.wav,فَبَشَّرْنَاهُ بِغُلَامٍ حَلِيمٍ,asSafat,96,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Fatir_chunks\ayah_41.wav,يُولِجُ اللَّيْلَ فِي النَّهَارِ وَيُولِجُ النَّهَارَ فِي اللَّيْلِ,Fatir,41,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_111.wav,وَمِنْهُمْ مَنْ يَمْشِي عَلَى أَرْبَعٍ,anNour,111,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_6.wav,إِنَّ الَّذِينَ كَفَرُوا بِآيَاتِ اللَّهِ لَهُمْ عَذَابٌ شَدِيدٌ,alImran,6,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Ibrahim_chunks\ayah_50.wav,يَتَجَرَّعُهُ وَلَا يَكَادُ يُسِيغُهُ وَيَاتِيهِ الْمَوْتُ مِنْ كُلِّ مَكَانٍ وَمَا هُوَ بِمَيِّتٍ,Ibrahim,50,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Sad_chunks\ayah_13.wav,فَلْيَرْتَقُوا فِي اِلَاسْبَابِ,Sad,13,Hasnae Sbai,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_88.wav,إِنَّمَا تَقْضِي هَذِهِ الْحَيَاةَ الدُّنْيَا,Taha,88,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_132.wav,إِنِ الْحُكْمُ إِلَّا لِلَّهِ,Yusuf,132,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_60.wav,إِنِّيَ أَنَا رَبُّكَ فَاخْلَعْ نَعْلَيْكَ,Israe,60,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alKahf_chunks\ayah_18.wav,لَنَتَّخِذَنَّ عَلَيْهِمْ مَسْجِدًا سَيَقُولُونَ ثَلَاثَةٌ رَابِعُهُمْ كَلْبُهُمْ وَيَقُولُونَ خَمْسَةٌ سَادِسُهُمْ كَلْبُهُمْ رَجْمًا بِالْغَيْبِ وَيَقُولُونَ سَبْعَةٌ وَثَامِنُهُمْ كَلْبُهُمْ,alKahf,18,Sheikh Ilyas Hajri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_274.wav,يَا أَيُّهَا الَّذِينَ آمَنُوا لَيَبْلُوَنَّكُمُ اللَّهُ بِشَيْءٍ مِنَ الصَّيْدِ تَنَالُهُ أَيْدِيكُمْ وَرِمَاحُكُمْ لِيَعْلَمَ اللَّهُ مَنْ يَخَافُهُ بِالْغَيْبِ,alMaeda,274,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_84.wav,أَوْ يَاخُذَهُمْ فِي تَقَلُّبِهِمْ فَمَا هُمْ بِمُعْجِزِينَ أَوْ يَاخُذَهُمْ عَلَى تَخَوُّفٍ,anNahl,84,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_268.wav,يَوْمَ تَبْيَضُّ وُجُوهٌ وَتَسْوَدُّ وُجُوهٌ,alImran,268,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_90.wav,إِنَّ الَّذِينَ كَذَّبُوا بِآيَاتِنَا وَاسْتَكْبَرُوا عَنْهَا لَا تُفَتَّحُ لَهُمُو أَبْوَابُ السَّمَاءِ وَلَا يَدْخُلُونَ الْجَنَّةَ,alAaraf,90,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_1.wav,بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ,alAhzab,1,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_244.wav,اللَّهُ يَبْسُطُ الرِّزْقَ لِمَنْ يَشَاءُ مِنْ عِبَادِهِ وَيَقْدِرُ لَهُ,alAnkabut,244,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_436.wav,أَمْ لَهُمُو أَعْيُنٌ يُبْصِرُونَ بِهَا أَمْ لَهُمُو آذَانٌ يَسْمَعُونَ بِهَا,alAaraf,436,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_788.wav,يَا أَيُّهَا الَّذِينَ آمَنُوا إِذَا تَدَايَنْتُمْ بِدَيْنٍ اِلَى أَجَلٍ مُسَمًّى فَاكْتُبُوهُ,alBaqara,788,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_37.wav,وَلَا تَوَلَّوَا عَنْهُ وَأَنْتُمْ تَسْمَعُونَ,alAnfal,37,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_507.wav,لَيْسَ عَلَيْكُمْ جُنَاحٌ اَنْ تَبْتَغُوا فَضْلًا مِنْ رَبِّكُمْ,alBaqara,507,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_19.wav,يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَدْخُلُوا بُيُوتَ النَّبِيءِ إِلَّا أَنْ يُوذَنَ لَكُمُو إِلَى طَعَامٍ غَيْرَ نَاظِرِينَ إِنَاهُ,alAhzab,19,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_286.wav,جَعَلَ اللَّهُ الْكَعْبَةَ الْبَيْتَ الْحَرَامَ قِيَامًا لِلنَّاسِ وَالشَّهْرَ الْحَرَامَ وَالْهَدْيَ وَالْقَلَائِدَ,alMaeda,286,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Ibrahim_chunks\ayah_90.wav,فَلَا تَحْسِبَنَّ اللَّهَ مُخْلِفَ وَعْدِهِ رُسُلَهُ,Ibrahim,90,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhqaf_chunks\ayah_5.wav,وَالَّذِينَ كَفَرُوا عَمَّا أُنْزِلُوا مُعْرِضُونَ,alAhqaf,5,Noura Ogbi,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_192.wav,وَتَرَى كَثِيرًا مِنْهُمْ يُسَارِعُونَ فِي اِلِاثْمِ وَالْعُدْوَانِ وَأَكْلِهِمُ السُّحْتَ,alMaeda,192,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_193.wav,قُلْ لَا تَعْتَذِرُوا لَنْ نُومِنَ لَكُمْ قَدْ نَبَّأَنَا اللَّهُ مِنَ اَخْبَارِكُمْ,atTawbah,193,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhqaf_chunks\ayah_85.wav,بِقَادِرٍ عَلَى أَنْ يُحْيِيَ الْمَوْتَى بَلَى,alAhqaf,85,Noura Ogbi,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_6.wav,وَمَا تَاتِيهِمْ مِنَ ايَةٍ مِنَ ايَاتِ رَبِّهِمُو إِلَّا كَانُوا عَنْهَا مُعْرِضِينَ فَقَدْ كَذَّبُوا بِالْحَقِّ,alAnaam,6,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alQasas_chunks\ayah_56.wav,قَالَتَا لَا نَسْقِي حَتَّى يُصْدِرَ الرِّعَاءُ وَأَبُونَا شَيْخٌ كَبِيرٌ,alQasas,56,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_88.wav,قَالَ بَلْ رَبُّكُمْ رَبُّ السَّمَاوَاتِ وَالَارْضِ الَّذِي فَطَرَهُنَّ,alAnbiyaa,88,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_261.wav,تَشَابَهَتْ قُلُوبُهُمْ,alBaqara,261,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhqaf_chunks\ayah_20.wav,إِنَ اَتَّبِعُ إِلَّا مَا يُوحَى إِلَيَّ,alAhqaf,20,Noura Ogbi,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_158.wav,فَآمَنَ لَهُ لُوطٌ,alAnkabut,158,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alKahf_chunks\ayah_4.wav,عٌ نَّفْسَكَ عَلَى آثَارِهِمُو إِنْ لَمْ يُومِنُوا بِهَذَا الْحَدِيثِ أَسَفًا إِنَّا جَعَلْنَا مَا عَلَى اَلَارْضِ زِينَةً لَهَا لِنَبْلُوَهُمُو أَيُّهُمُو أَحْ,alKahf,4,Sheikh Ilyas Hajri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_195.wav,وَهُوَ الَّذِي أَنْشَأَ جَنَّاتٍ مَعْرُوشَاتٍ وَغَيْرَ مَعْرُوشَاتٍ وَالنَّخْلَ وَالزَّرْعَ مُخْتَلِفًا ا۟كْلُهُ وَالزَّيْتُونَ وَالرُّمَّانَ مُتَشَابِهًا وَغَيْرَ,alAnaam,195,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_107.wav,مِنَ الَّذِينَ هَادُوا يُحَرِّفُونَ الْكَلِمَ عَنْ مَوَاضِعِهِ وَيَقُولُونَ سَمِعْنَا وَعَصَيْنَا وَاسْمَعْ غَيْرَ مُسْمَعٍ وَرَاعِنَا لَيًّا بِأَلْسِنَتِهِمْ وَطَعْنًا فِي الدِّينِ,anNisaa,107,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Sad_chunks\ayah_38.wav,ذَلِكَ ظَنُّ الَّذِينَ كَفَرُوا,Sad,38,Hasnae Sbai,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_100.wav,وَلَوِ اتَّبَعَ الْحَقُّ أُهْوَاءَهُمْ لَفَسَدَتِ السَّمَاوَاتُ وَالَارْضُ وَمَنْ فِيهِنَ,alMuminun,100,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_87.wav,وَعَلَى اللَّهِ فَتَوَكَّلُوا إِنْ كُنْتُمْ مُومِنِينَ,alMaeda,87,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_185.wav,فَدِيَةٌ مُسَلَّمَةٌ اِلَى أَهْلِهِ وَتَحْرِيرُ رَقَبَةٍ مُومِنَةٍ,anNisaa,185,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_78.wav,إِنَّ مَا صَنَعُوا كَيْدُ سَاحِرٍ,Taha,78,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_293.wav,إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ,alBaqara,293,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_228.wav,ثُمَّ بَعَثْنَا مِنْ بَعْدِهِمْ مُوسَى بِآيَاتِنَا إِلَى فِرْعَوْنَ وَمَلَئِهِ فَظَلَمُوا بِهَا فَانْظُرْ كَيْفَ كَانَ عَاقِبَةُ الْمُفْسِدِينَ,alAaraf,228,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_87.wav,فَنَظَرَ نَظْرَةً فِي النُّجُومِ فَقَالَ إِنِّي سَقِيمٌ,asSafat,87,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_70.wav,وَلَقَدَ اتَيْنَا مُوسَى الْكِتَابَ لَعَلَّهُمْ يَهْتَدُونَ,alMuminun,70,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_185.wav,وَلَيُبَيِّنَنَّ لَكُمْ يَوْمَ الْقِيَامَةِ مَا كُنْتُمْ فِيهِ تَخْتَلِفُونَ,anNahl,185,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_510.wav,رَبَّنَا وَآتِنَا مَا وَعَدْ,alImran,510,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_21.wav,وَإِذَا حَضَرَ الْقِسْمَةَ أُولُوا الْقُرْبَى وَالْيَتَامَى وَالْمَسَاكِينُ فَارْزُقُوهُمْ مِنْهُ وَقُولُوا لَهُمْ قَوْلًا مَعْرُوفًا,anNisaa,21,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_706.wav,اللَّهُ وَلِيُّ الَّذِينَ آمَنُوا يُخْرِجُهُمْ مِنَ الظُّلُمَاتِ إِلَى النُّورِ,alBaqara,706,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_27.wav,وَتَحْسِبُونَهُ هَيِّنًا وَهُوَ عِنْدَ اللَّهِ عَظِيمٌ,anNour,27,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_16.wav,لَيَجْمَعَنَّكُمُو إِلَى يَوْمِ الْقِيَامَةِ لَا رَيْبَ فِيهِ,alAnaam,16,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_76.wav,إِنَّمَا النَّسِيُّ زِيَادَةٌ فِي الْكُفْرِ يَضِلُّ بِهِ الَّذِينَ كَفَرُوا يُحِلُّونَهُ عَامًا وَيُحَرِّمُونَهُ عَامًا,atTawbah,76,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHijr_chunks\ayah_25.wav,فَمَا أَغْنَى عَنْهُمْ مَا كَانُوا يَكْسِبُونَ وَمَا خَلَقْنَا السَّمَاوَاتِ وَالَارْضَ وَمَا بَيْنَهُمَا إِلَّا بِالْحَقِّ وَإِنَّ السَّاعَةَ لَآتِيَةٌ فَاصْفَحِ الصَّفْحَ الْجَمِيلَ,alHijr,25,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_182.wav,ذُرِّيَّةَ مَنْ حَمَلْنَا مَعَ نُوحٍ,Israe,182,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Houd_chunks\ayah_49.wav,فَلَمَّا جَاءَ امْرُنَا نَجَّيْنَا صَالِحًا وَالذِينَ ءَامَنُوا مَعَهُ بِرَحْمَةٍ مِّنَّا وَمِنْ خِزْيِ يَوْمَئِذٍ إِنَّ رَبَّكَ هُوَ اَلْقَوِيُّ اُلْعَزِيزُ وَأَخَذَ اَلذِينَ ظَلَمُوا,Houd,49,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alQasas_chunks\ayah_81.wav,اسْلُكْ يَدَكَ فِي جَيْبِكَ تَخْرُجْ بَيْضَاءَ مِنْ غَيْرِ سُوءٍ,alQasas,81,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_161.wav,وَوَهَبْنَا لَهُ إِسْحَاقَ وَيَعْقُوبَ,alAnkabut,161,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_69.wav,وَتُوبُوا إِلَى اللَّهِ جَمِيعًا اَيُّهَ الْمُومِنُونَ لَعَلَّكُمْ تُفْلِحُونَ,anNour,69,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_80.wav,فَأُلْقِيَ السَّحَرَةُ سُجَّدًا,Taha,80,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_170.wav,مَا كَانَ مُحَمَّدٌ اَبَا أَحَدٍ مِنْ رِجَالِكُمْ,alAhzab,170,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_113.wav,هُوَ الَّذِي أَيَّدَكَ بِنَصْرِهِ وَبِالْمُومِنِينَ,alAnfal,113,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_264.wav,وَلْتَكُنْ مِنْكُمُو أُمَّةٌ يَدْعُونَ إِلَى الْخَيْرِ وَيَامُرُونَ بِالْمَعْرُوفِ وَيَنْهَوْنَ عَنِ الْمُنْكَرِ,alImran,264,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_66.wav,وَقَدْ خَابَ مَنِ افْتَرَى,Taha,66,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_30.wav,بَلْ هُمُ الْيَوْمَ مُسْتَسْلِمُونَ,asSafat,30,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_86.wav,حَتَّى إِذَا اَدَّارَكُوا فِيهَا جَمِيعًا قَالَتُ اُخْرَاهُمْ لِأُولَاهُمْ,alAaraf,86,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHujurat_chunks\ayah_17.wav,فَإِنْ فَاءَتْ فَأَصْلِحُوا بَيْنَهُمَا بِالْعَدْلِ وَأَقْسِطُوا,alHujurat,17,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_52.wav,يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَدْخُلُوا بُيُوتًا غَيْرَ بُيُوتِكُمْ حَتَّى تَسْتَانِسُوا وَتُسَلِّمُوا عَلَى أَهْلِهَا,anNour,52,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Ibrahim_chunks\ayah_61.wav,قُلْ تَمَتَّعُوا فَإِنَّ مَصِيرَكُمُو إِلَى النَّارِ,Ibrahim,61,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_198.wav,ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُ زَكَرِيَّاءَ,Israe,198,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_74.wav,وَلَا يَسْمَعُ الصُّمُّ الدُّعَاءَ اذَا مَا يُنْذَرُونَ,alAnbiyaa,74,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_291.wav,إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ,alBaqara,291,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_112.wav,وَلَقَدْ مَنَنَّا عَلَى مُوسَى وَهَارُونَ,asSafat,112,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_140.wav,وَمَا نَرَى مَعَكُمْ شُفَعَاءَكُمُ الَّذِينَ زَعَمْتُمُو أَنَّهُمْ فِيكُمْ شُرَكَاءَ لَقَدْ تَقَطَّعَ بَيْنَكُمْ وَضَلَّ عَنْكُمْ مَا كُنْتُمْ تَزْعُمُونَ,alAnaam,140,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_203.wav,وَلَدَارُ اُلَاخِرَةِ خَيْرٌ لِلَّذِينَ اتَّقَوَا,Yusuf,203,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Fatir_chunks\ayah_13.wav,فَأَنَّى تُوفَكُونِ,Fatir,13,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNajm_chunks\ayah_2.wav,وَالنَّجْمِ إِذَا هَوَى مَا ضَلَّ صَاحِبُكُمْ وَمَا غَوَى وَمَا يَنْطِقُ عَنِ الْهَوَى,anNajm,2,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_259.wav,وَقَالَ الْمَلَأُ مِنْ قَوْمِ فِرْعَوْنَ أَتَذَرُ مُوسَى وَقَوْمَهُ لِيُفْسِدُوا فِي اِلَارْضِ وَيَذَرَكَ وَآلِهَتَكَ,alAaraf,259,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhqaf_chunks\ayah_46.wav,فِي أُمَمٍ قَدْ خَلَتْ مِنْ قَبْلِهِمْ مِنَ الْجِنِّ وَالِانسِ,alAhqaf,46,Noura Ogbi,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_352.wav,وَمَا بَعْضُهُمْ بِتَابِعٍ قِبْلَةَ بَعْضٍ,alBaqara,352,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_14.wav,وَالرَّاسِخُونَ فِي الْعِلْمِ يَقُولُونَ آمَنَّا بِهِ كُلٌّ مِنْ عِنْدِ رَبِّنَا,alImran,14,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_197.wav,عَلَى اللَّهِ تَوَكَّ,alAaraf,197,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_586.wav,وَلَا تَجْعَلُوا اللَّهَ عُرْضَةً لِأَيْمَانِكُمُو أَنْ تَبَرُّوا وَتَتَّقُوا وَتُصْلِحُوا بَيْنَ النَّاسِ,alBaqara,586,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_128.wav,فَمَحَوْنَا آيَةَ اللَّيْلِ وَجَعَلْنَا,Israe,128,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_81.wav,فَمَا مَتَاعُ الْحَيَاةِ الدُّنْيَا فِي اِلَاخِرَةِ إِلَّا قَلِيلٌ,atTawbah,81,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_271.wav,لَقَدْ جَاءَكُمْ رَسُولٌ مِنَ اَنْفُسِكُمْ عَزِيزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيصٌ عَلَيْكُمْ بِالْمُومِنِينَ رَءُوفٌ رَحِيمٌ,atTawbah,271,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_29.wav,تَقِيمٍ,alAaraf,29,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_81.wav,أَتَامُرُونَ النَّاسَ بِالْبِرِّ وَتَنْسَوْنَ أَنْفُسَكُمْ وَأَنْتُمْ تَتْلُونَ الْكِتَابَ,alBaqara,81,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_4.wav,نَزَّلَ عَلَيْكَ الْكِتَابَ بِالْحَقِّ مُصَدِّقًا لِمَا بَيْنَ يَدَيْهِ وَأَنْزَلَ اَلتَّوْرَاةَ وَالِانْجِيلَ,alImran,4,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Sad_chunks\ayah_26.wav,وَقَالُوا رَبَّنَا عَجِّلْ لَنَا قِطَّنَا قَبْلَ يَوْمِ الْحِسَابِ,Sad,26,Hasnae Sbai,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_34.wav,وَأَنْزَلَ مِنَ السَّمَاءِ مَاءً فَأَخْرَجَ بِهِ مِنَ الثَّمَرَاتِ رِزْقًا لَكُمْ,alBaqara,34,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_84.wav,أُولَئِكَ أَصْحَابُ النَّارِ هُمْ فِيهَا خَالِدُونَ,Yunus,84,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_27.wav,فَلَا تُقَاتِلُونَ قَوْمًا نَكَثُوا أَيْمَانَهُمْ وَهَمُّوا بِإِخْرَاجِ الرَّسُولِ وَهُمْ بَدَءُوكُمُو أَوَّلَ مَرَّةٍ,atTawbah,27,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_679.wav,فَهَزَمُوهُمْ بِإِذْنِ اللَّهِ وَقَتَلَ دَاوُودُ جَالُوتَ,alBaqara,679,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_190.wav,فَاصْبِرُواْ حَتَّ,alAaraf,190,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_96.wav,قَالَ لَأَقْتُلَنَّكَ,alMaeda,96,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_217.wav,وَعَمِلَ صَالِحًا فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ,alMaeda,217,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_26.wav,احْشُرُوا الَّذِينَ ظَلَمُوا وَأَزْوَاجَهُمْ وَمَا كَانُوا يَعْبُدُونَ مِنْ دُونِ اللَّهِ فَاهْدُوهُمْ,asSafat,26,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_196.wav,رَ مُتَشَابِهٍ كُلُوا مِنْ ثَمَرِهِ إِذَا أَثْمَرَ وَآتُوا حَقَّهُ يَوْمَ حِصَادِهِ وَلَا تُسْرِفُوا إِنَّهُ لَا يُحِبُّ الْمُسْرِفِينَ,alAnaam,196,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_45.wav,فَأَمَّا الَّذِينَ آمَنُوا فَيَعْلَمُونَ أَنَّهُ الْحَقُّ مِنْ رَبِّهِمْ,alBaqara,45,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMulk_chunks\ayah_30.wav,فَسَتَعْلَمُونَ كَيْفَ نَذِيرِ,alMulk,30,MIXED,MIXED
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_523.wav,وَاللَّهُ لَا يُحِبُّ الْفَسَادَ,alBaqara,523,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_101.wav,ذَلِكَ مِنَ اَنْبَاءِ الْغَيْبِ نُوحِيهِ إِلَيْكَ,alImran,101,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Sad_chunks\ayah_66.wav,وَكُلٌّ مِنَ اَلَاخْيَارِ,Sad,66,Hasnae Sbai,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alKahf_chunks\ayah_51.wav,بَلْ لَهُمْ مَوْعِدٌ لَنْ يَجِدُوا مِنْ دُونِهِ مَوْئِلًا وَتِلْكَ الْقُرَى أَهْلَكْنَاهُمْ لَمَّا ظَلَمُوا وَجَعَلْنَا لِمُهْلَكِهِمْ مَوْعِدًا وَإِذْ قَالَ مُوسَى لِفَتَاهُ لَا,alKahf,51,Sheikh Ilyas Hajri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_28.wav,قَالَ فَبِمَا أَغْوَيْتَنِي لَأَقْعُدَنَّ لَهُمْ صِرَاطَكَ الْمُسْ,alAaraf,28,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_121.wav,وَإِنْ كَذَّبُوكَ فَقُلْ لِي عَمَلِي وَلَكُمْ عَمَلُكُمُو أَنْتُمْ بَرِيئُونَ مِمَّا أَعْمَلُ,Yunus,121,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_7.wav,تَعَالَى عَمَّا يُشْرِكُونَ,anNahl,7,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_219.wav,ثُمَّ جَاهَدُوا وَصَبَرُوا إِنَّ رَبَّكَ مِنْ بَعْدِهَا لَغَفُورٌ رَحِيمٌ,anNahl,219,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_98.wav,قُلِ اِنَّ هُدَى اللَّهِ هُوَ الْهُدَى وَأُمِرْنَا لِنُسْلِمَ لِرَبِّ الْعَالَمِينَ وَأَنَ اَقِيمُوا الصَّلَاةَ وَاتَّقُوهُ وَهُوَ الَّذِي إِلَيْهِ تُحْشَرُونَ,alAnaam,98,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_346.wav,إِذِ الْحَرَامِ,alBaqara,346,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_380.wav,وَاللَّهُ يُحِبُّ الْمُحْسِنِينَ,alImran,380,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_19.wav,مَا خَلَقَ اللَّهُ ذَلِكَ إِلَّا بِالْحَقِّ,Yunus,19,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_91.wav,وَاللَّهُ يَرْزُقُ مَنْ يَشَاءُ بِغَيْرِ حِسَابٍ,anNour,91,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_255.wav,وَلِيَتَمَتَّعُوا,alAnkabut,255,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_25.wav,وَهُوَ الَّذِي سَخَّرَ الْبَحْرَ لِتَاكُلُوا مِنْهُ لَحْمًا طَرِيًّا وَتَسْتَخْرِجُوا مِنْهُ حِلْيَةً تَلْبَسُونَهَا,anNahl,25,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_315.wav,وَيَعْقُوبَ وَالَاسْبَاطِ وَمَا أُوتِيَ مُوسَى وَعِيسَى وَمَا أُوتِيَ اَلنَّبِيئُِونَ مِنْ رَبِّهِمْ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِنْهُمْ,alBaqara,315,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_68.wav,إِنَ اَحْسَنْتُمُو أَحْسَنْتُمْ لِأَنْفُسِكُمْ,Israe,68,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_273.wav,فَقَدْ سَأَلُوا مُوسَى أَكْبَرَ مِنْ ذَلِكَ فَقَالُوا أَرِنَا اللَّهَ جَهْرَةٌ,anNisaa,273,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yasin_chunks\ayah_81.wav,أَفَلَا يَشْكُرُونَ,Yasin,81,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_121.wav,هَلْ يَنْظُرُونَ إِلَّا تَاوِيلَهُ,alAaraf,121,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alQasas_chunks\ayah_88.wav,إِنَّكَ مِنَ اَلَامِنِينَ,alQasas,88,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_191.wav,وَلَا تَشْتَرُوا بِعَهْدِ اللَّهِ ثَمَنًا قَلِيلًا,anNahl,191,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_530.wav,فَإِنْ زَلَلْتُمْ مِنْ بَعْدِ مَا جَاءَتْكُمُ الْبَيِّنَاتُ فَاعْلَمُوا أَنَّ اللَّهَ عَزِيزٌ حَكِيمٌ,alBaqara,530,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_49.wav,إِلَّا تَذْكِرَةً لِمَنْ يَخْشَى,Israe,49,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_166.wav,قَالَ إِنَّمَا أَشْكُوا بَثِّي وَحُزْنِيَ إِلَى اللَّهِ,Yusuf,166,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_39.wav,لَا إِلَهَ إِلَّا هُوَ الْعَزِيزُ الْحَكِيمُ,alImran,39,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_34.wav,فَإِنْ كَانَ لَكُمْ وَلَدٌ فَلَهُنَّ اَلثُّمُنُ مِمَّا تَرَكْتُمْ مِنْ بَعْدِ وَصِيَّةٍ تُوفُونَ بِهَا أَوْ دَيْنِ,anNisaa,34,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_56.wav,وَمَنْ يُرِدْ فِيهِ بِإِلْحَادٍ بِظُلْمٍ نُذِقْهُ مِنْ عَذَابٍ اَلِيمٍ,alHajj,56,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_125.wav,وَإِنَّ لَكُمْ فِي اِلَانْعَامِ لَعِبْرَةً,anNahl,125,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRaad_chunks\ayah_40.wav,الم,arRaad,40,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_98.wav,فَرَجَعْنَاكَ إِلَى أُمِّكَ كَيْ تَقَرَّ عَيْنُهَا وَلَا تَحْزَنَ,Israe,98,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_195.wav,لَبِيسَ مَا كَانُوا يَصْنَعُونَ,alMaeda,195,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_209.wav,إِنَّمَا يَفْتَرِي الْكَذِبَ الَّذِينَ لَا يُومِنُونَ بِآيَاتِ اللَّهِ,anNahl,209,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_82.wav,أَفَلَا تَعْقِلُونَ,alBaqara,82,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_133.wav,إِنَّ الَّذِينَ هُمْ مِنْ خَشْيَةِ رَبِّهِمْ مُشْفِقُونَ,alMuminun,133,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_438.wav,كُمْ مُصِيبَةٌ قَدَ اَصَبْتُمْ مِثْلَيْهَا قُلْتُمُو أَنَّى هَذَا قُلْ هُوَ مِنْ عِنْدِ أَنْفُسِكُمْ,alImran,438,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhqaf_chunks\ayah_32.wav,وَوَصَّيْنَا اَلِانسَانَ بِوَالِدَيْهِ حُسْنًا,alAhqaf,32,Noura Ogbi,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_23.wav,فَلْيَتَّقُوا اللَّهَ وَلْيَقُولُوا قَوْلًا سَدِيدًا,anNisaa,23,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_50.wav,وَقِيلَ لِلَّذِينَ اتَّقَوْا مَاذَا أَنْزَلَ رَبُّكُمْ قَالُوا خَيْرًا,anNahl,50,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_146.wav,نَرْفَعُ دَرَجَاتِ مَنْ نَشَاءُ وَفَوْقَ كُلِّ ذِي عِلْمٍ عَلِيمٌ,Yusuf,146,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_737.wav,فَمَثَلُهُ كَمَثَلِ صَفْوَانٍ عَلَيْهِ تُرَابٌ فَأَصَابَهُ وَابِلٌ فَتَرَكَهُ صَلْدًا,alBaqara,737,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMutafifin_chunks\ayah_10.wav,وَمَا أَدْرَاكَ مَا عِلِّيُّونَ كِتَابٌ مَرْقُومٌ,alMutafifin,10,Assiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_230.wav,فَالْيَوْمَ نُنَجِّيكَ بِبَدَنِكَ لِتَكُونَ لِمَنْ خَلْفَكَ آيَةً,Yunus,230,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_102.wav,الَّذِينَ عَاهَدْتَّ مِنْهُمْ ثُمَّ يَنْقُضُونَ عَهْدَهُمْ فِي كُلِّ مَرَّةٍ وَهُمْ لَا يَتَّقُونَ,alAnfal,102,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNajm_chunks\ayah_43.wav,فَاسْجُدُوا لِلَّهِ وَاعْبُدُوا,anNajm,43,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_66.wav,وَكُلَا مِنْهَا رَغَدًا حَيْثُ شِئْتُمَا وَلَا تَقْرَبَا هَذِهِ الشَّجَرَةَ فَتَكُونَا مِنَ الظَّالِمِينَ,alBaqara,66,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_59.wav,وَأَذِّنْ فِي النَّاسِ بِالْحَجِّ يَاتُوكَ رِجَالًا وَعَلَى كُلِّ ضَامِرٍ يَاتِينَ مِنْ كُلِّ فَجٍّ عَمِيقٍ,alHajj,59,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_147.wav,فَإِمَّا يَاتِيَنَّكُمْ مِنِّي هُدًى,Taha,147,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_112.wav,وَضُرِبَتْ عَلَيْهِمُ الذِّلَّةُ وَالْمَسْكَنَةُ وَبَاءُوا بِغَضَبٍ مِنَ اللَّهِ,alBaqara,112,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_179.wav,وَأُولَئِكُمْ جَعَلْنَا لَكُمْ عَلَيْهِمْ سُلْطَانًا مُبِينًا,anNisaa,179,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alGhachiya_chunks\ayah_7.wav,وَزَرَابِيُّ مَبْثُوثَةٌ,alGhachiya,7,Ramlah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_196.wav,إِنْ هُوَ إِلَّا ذِكْرٌ لِلْعَالَمِينَ,Yusuf,196,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_80.wav,إِذْ يُرِيكَهُمُ اللَّهُ فِي مَنَامِكَ قَلِيلًا وَلَوَ اَرَاكَهُمْ كَثِيرًا لَفَشِلْتُمْ وَلَتَنَازَعْتُمْ فِي اِلَامْرِ وَلَكِنَّ اللَّهَ سَلَّمَ,alAnfal,80,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_184.wav,وَجَاءَ الْمُعَذِّرُونَ مِنَ اَلَاعْرَابِ لِيُوذَنَ لَهُمْ وَقَعَدَ الَّذِينَ كَذَبُوا اللَّهَ وَرَسُولَهُ,atTawbah,184,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_43.wav,قَالَ فِيهَا تَحْيَوْنَ وَفِيهَا تَمُوتُونَ وَمِنْهَا تُخْرَجُونَ,alAaraf,43,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alQasas_chunks\ayah_129.wav,الَّذِينَ ءَاتَيْنَاهُمُ الْكِتَابَ مِنْ قَبْلِهِ هُمْ بِهِ يُومِنُونَ,alQasas,129,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_24.wav,فَإِذْ لَمْ يَاتُوا بِالشُّهَدَاءِ فَأُولَئِكَ عِنْدَ اللَّهِ هُمُ الْكَاذِبُونَ,anNour,24,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_172.wav,قَالُوا إِنَّا بِمَا أُرْسِلَ بِهِ مُومِنُونَ,alAaraf,172,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_101.wav,وَيَجْعَلُونَ لِمَا لَا يَعْلَمُونَ نَصِيبًا مِمَّا رَزَقْنَاهُمْ,anNahl,101,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_537.wav,وَاللَّهُ يَرْزُقُ مَنْ يَشَاءُ بِغَيْرِ حِسَابٍ,alBaqara,537,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_399.wav,وَلَقَدْ ذَرَأْنَا لِجَهَنَّمَ كَثِيرًا مِنَ الْجِنِّ وَالِانسِ,alAaraf,399,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_201.wav,وَإِذَ اَخَذَ اللَّهُ مِيثَاقَ النَّبِيئِينَ لَمَا آتَيْنَاكُمْ مِنْ كِتَابٍ وَحِكْمَةٍ ثُمَّ جَاءَكُمْ رَسُولٌ مُصَدِّقٌ,alImran,201,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alFatiha_chunks\ayah_1.wav,أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ,alFatiha,1,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMutafifin_chunks\ayah_13.wav,وَيْلٌ يَوْمَئِذٍ لِلْمُكَذِّبِينَ,alMutafifin,13,Assiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMulk_chunks\ayah_38.wav,بَلْ لَجُّوا فِي عُتُوٍّ وَنُفُورٍ,alMulk,38,MIXED,MIXED
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_710.wav,قَالَ أَنَا أُحْيِي وَأُمِيتُ,alBaqara,710,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Ibrahim_chunks\ayah_91.wav,وَلَا تَحْسِبَنَّ اللَّهَ غَافِلًا عَمَّا يَعْمَلُ الظَّالِمُونَ,Ibrahim,91,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_151.wav,وَلَكِنَّ أَكْثَرَهُمْ لَا يَعْلَمُونَ,Yunus,151,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Fatir_chunks\ayah_46.wav,هَذَا عَذْبٌ فُرَاتٌ سَائِغٌ شَرَابُهُ وَهَذَا مِلْحٌ اُجَاجٌ,Fatir,46,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_397.wav,مَنْ يَهْدِ اللَّهُ فَهُوَ الْمُهْتَدِي,alAaraf,397,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_218.wav,ثُمَّ آتَيْنَا مُوسَى الْكِتَابَ تَمَامًا عَلَى الَّذِي أَحْسَنَ وَتَفْصِيلًا لِكُلِّ شَيْءٍ وَهُدًى وَرَحْمَةً لَعَلَّهُمْ بِلِقَاءِ رَبِّهِمْ يُومِنُونَ,alAnaam,218,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_28.wav,فَإِنْ كَانَ لَهُ إِخْوَةٌ فَلِأُمِّهِ السُّدُسُ مِنْ بَعْدِ وَصِيَّةٍ يُوصِي بِهَا أَوْ دَيْنِ,anNisaa,28,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Mariam_chunks\ayah_34.wav,الَّتِي نُورِثُ مِنْ عِبَادِنَا مَنْ كَانَ تَقِيًّا وَمَا نَتَنَزَّلُ إِلَّا بِأَمْرِ رَبِّكَ لَهُ مَا بَيْنَ أَيْدِينَا وَمَا خَلْفَنَا وَمَا بَيْنَ ذَلِكَ وَمَا كَانَ رَبُّكَ نَسِيًّا رَبُّ السَّمَاوَاتِ وَالَارْضِ وَمَا بَيْنَهُمْ,Mariam,34,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_105.wav,وَلَا تَحْسِبَنَّ الَّذِينَ كَفَرُوا سَبَقُوا إِنَّهُمْ لَا يُعْجِزُونَ,alAnfal,105,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Fatir_chunks\ayah_73.wav,إِنَّهُ غَفُورٌ شَكُورٌ,Fatir,73,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_3.wav,يَسْأَلُونَكَ عَنِ اِلَانفَالِ,alAnfal,3,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alQasas_chunks\ayah_77.wav,وَأَنَ اَلْقِ عَصَاكَ,alQasas,77,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_66.wav,أُولَئِكَ هُمُ الْخَاسِرُونَ,alAnfal,66,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_13.wav,مَا كَانُوا خَالِدِينَ,alAnbiyaa,13,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_12.wav,فَأَمَّا الَّذِينَ فِي قُلُوبِهِمْ زَيْغٌ فَيَتَّبِعُونَ مَا تَشَابَهَ مِنْهُ ابْتِغَاءَ الْفِتْنَةِ وَابْتِغَاءَ تَاوِيلِهِ,alImran,12,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_66.wav,وَكَذَلِكَ نُفَصِّلُ اُلَايَاتِ وَلِتَسْتَبِينَ سَبِيلَ الْمُجْرِمِينَ,alAnaam,66,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_761.wav,لَيْسَ عَلَيْكَ هُدَاهُمْ وَلَكِنَّ اللَّهَ يَهْدِي مَنْ يَشَاءُ,alBaqara,761,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_38.wav,عَالِمُ الْغَيْبِ وَالشَّهَادَةِ فَتَعَالَى عَمَّا يُشْرِكُونَ,alMuminun,38,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_103.wav,قُلْ هَلْ مِنْ شُرَكَائِكُمْ مَنْ يَهْدِي إِلَى الْحَقِّ,Yunus,103,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_16.wav,وَالْخَامِسَةُ أَنْ غَضِبَ اللَّهُ عَلَيْهَا إِنْ كَانَ مِنَ الصَّادِقِينَ,anNour,16,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_437.wav,الْحُرُّ بِالْحُرِّ وَالْعَبْدُ بِالْعَبْدِ وَالُانْثَى بِالُانْثَى,alBaqara,437,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_47.wav,إِنَّ اللَّهَ عَلِيمٌ بِمَا كُنْتُمْ تَعْمَلُونَ,anNahl,47,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_71.wav,أَفَلَا يَرَوْنَ أَنَّا نَاتِيَ اِلَارْضَ نَنْقُصُهَا مِنَ اَطْرَافِهَا أَفَ,alAnbiyaa,71,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_574.wav,وَلَا تُنْكِحُوا الْمُشْرِكِينَ حَتَّى يُومِنُوا,alBaqara,574,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_256.wav,ذَلِكَ بِأَنَّهُمْ لَا يُصِيبُهُمْ ظَمَأٌ وَلَا نَصَبٌ وَلَا مَخْمَصَةٌ فِي سَبِيلِ اللَّهِ وَلَا يَطَئُونَ مَوْطِئًا,atTawbah,256,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_98.wav,لَقَدْ جَاءَتْ رُسُلُ رَبِّنَا بِالْحَقِّ,alAaraf,98,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_115.wav,وَلَا تَخَافُونَ أَنَّكُمُو أَشْرَكْتُمْ بِاللَّهِ مَا لَمْ يُنَزِّلْ بِهِ عَلَيْكُمْ سُلْطَانًا,alAnaam,115,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Sad_chunks\ayah_23.wav,كُلٌّ لَهُ أَوَّابٌ,Sad,23,Hasnae Sbai,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_111.wav,وَمَا مَنَعَهُمُو أَنْ تُقْبَلَ مِنْهُمْ نَفَقَاتُهُمُو إِلَّا أَنَّهُمْ كَفَرُوا بِاللَّهِ وَبِرَسُولِهِ وَلَا يَاتُونَ الصَّرَاطَ إِلَّا وَهُمْ كُسَالَى وَلَا يُنْفِقُونَ إِلَّا وَهُمْ كَارِهُونَ,atTawbah,111,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_284.wav,إِنَّا أَوْحَيْنَا إِلَيْكَ كَمَا أَوْحَيْنَا إِلَى نُوحٍ,anNisaa,284,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_122.wav,فَجَعَلْنَاهَا نَكَالًا لِمَا بَيْنَ يَدَيْهَا وَمَا خَلْفَهَا وَمَوْعِظَةً لِلْمُتَّقِينَ,alBaqara,122,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_304.wav,حَاقَ إِلَهًا وَاحِدًا,alBaqara,304,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNabaa_chunks\ayah_23.wav,إِنَّ لِلْمُتَّقِينَ مَفَازًا حَدَائِقَ وَأَعْنَابًا وَكَوَاعِبَ أَتْرَابًا وَكَأْسًا دِهَاقًا لَا يَسْمَعُونَ فِيهَا لَغْوًا وَلَا كِذَّابًا,anNabaa,23,MIXED,MIXED
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alGhachiya_chunks\ayah_5.wav,فَذَكِّرِ اِنَّمَا أَنْتَ مُذَكِّرٌ,alGhachiya,5,Ramlah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRaad_chunks\ayah_110.wav,وَلَوَ اَنَّ قُرْآنًا سُيِّرَتْ بِهِ الْجِبَالُ أَوْ قُطِّعَتْ بِهِ اِلَارْضُ أَوْ كُلِّمَ بِهِ الْمَوْتَى,arRaad,110,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_143.wav,فَمَا كَانَ اللَّهُ لِيَظْلِمَهُمْ وَلَكِنْ كَانُوا أَنْفُسَهُمْ يَظْلِمُونَ,atTawbah,143,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\adDariyat_chunks\ayah_32.wav,وَفِي عَادٍ اِذَ اَرْسَلْنَا عَلَيْهِمُ الرِّيحَ الْعَقِيمَ مَا تَذَرُ مِنْ شَيْءٍ اَتَتْ عَلَيْهِ إِلَّا جَعَلَتْهُ كَالرَّمِيمِ,adDariyat,32,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_780.wav,يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَذَرُوا مَا بَقِيَ مِنَ الرِّبَا إِنْ كُنْتُمْ مُومِنِينَ,alBaqara,780,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHijr_chunks\ayah_29.wav,اجِدِينَ وَاعْبُدْ رَبَّكَ حَتَّى يَاتِيَكَ الْيَقِينُ,alHijr,29,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_326.wav,وَلَقَدْ نَصَرَكُمُ اللَّهُ بِبَدْرٍ وَأَنْتُمُو أَذِلَّةٌ,alImran,326,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_191.wav,وَقَارُونَ وَفِرْعَوْنَ وَهَامَانَ,alAnkabut,191,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_280.wav,قَالَ أَغَيْرَ اللَّهِ أَبْغِيكُمُو إِلَهًا وَهُوَ فَضَّلَكُمْ عَلَى الْعَالَمِينَ,alAaraf,280,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_612.wav,وَلَا تُمْسِكُوهُنَّ ضِرَارًا لِتَعْتَدُوا,alBaqara,612,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_516.wav,وَاللَّهُ سَرِيعُ الْحِسَابِ,alBaqara,516,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\adDariyat_chunks\ayah_24.wav,قَالُوا كَذَلِكِ قَالَ رَبُّكِ إِنَّهُ هُوَ الْحَكِيمُ الْعَلِيمُ,adDariyat,24,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_289.wav,ذَلِكَ بِمَا عَصَوْا وَكَانُوا يَعْتَدُونَ,alImran,289,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Fatir_chunks\ayah_23.wav,فَلَا تَذْهَبْ نَفْسُكَ عَلَيْهِمْ حَسَرَاتٍ,Fatir,23,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_139.wav,أَلَمْ تَرَ أَنَّ اللَّهَ سَخَّرَ لَكُمْ مَا فِي اِلَارْضِ وَالْفُلْكَ تَجْرِي فِي الْبَحْرِ بِأَمْرِهِ,alHajj,139,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_567.wav,وَيَسْأَلُونَكَ عَنِ الْيَتَامَى قُلِ اِصْلَاحٌ لَهُمْ خَيْرٌ,alBaqara,567,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_631.wav,فَإِذَا بَلَغْنَ أَجَلَهُنَّ فَلَا جُنَاحَ عَلَيْكُمْ فِيمَا فَعَلْنَ فِي أَنْفُسِهِنَّ بِالْمَعْرُوفِ,alBaqara,631,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_94.wav,وَلَوْ تَرَى إِذْ يَتَوَفَّى الَّذِينَ كَفَرُوا الْمَلَائِكَةُ يَضْرِبُونَ وُجُوهَهُمْ وَأَدْبَارَهُمْ وَذُوقُوا عَذَابَ الْحَرِيقِ,alAnfal,94,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_617.wav,وَإِذَا طَلَّقْتُمُ النِّسَاءَ فَبَلَغْنَ أَجَلَهُنَّ فَلَا تَعْضُلُوهُنَّ أَنْ يَنْكِحْنَ أَزْوَاجَهُنَّ إِذَا تَرَاضَوْا بَيْنَهُمْ بِالْمَعْرُوفِ,alBaqara,617,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_116.wav,إِنَّهُمْ كَانُوا قَوْمَ سَوْءٍ فَأَغْرَقْنَاهُمُو أَجِمَعِينَ,alAnbiyaa,116,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_436.wav,وَيُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَإِنْ كَانُوا مِنْ قَبْلُ لَفِي ضَلَالٍ مُبِينٍ,alImran,436,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_42.wav,وَهُوَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ,alAnkabut,42,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_159.wav,لَا يَحْزُنُهُمُ اُلْفَزَعُ اُلَاكْبَرُ,alAnbiyaa,159,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_92.wav,وَسَيَحْلِفُونَ بِاللَّهِ لَوِ اِسْتَطَعْنَا لَخَرَجْنَا مَعَكُمْ يُهْلِكُونَ أَنْفُسَهُمْ وَاللَّهُ يَعْلَمُ إِنَّهُمْ لَكَاذِبُونَ,atTawbah,92,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_158.wav,قُلْ كُلٌّ مِنْ عِنْدِ اللَّهِ فَمَالِ هَؤُلَاءِ الْقَوْمِ لَا يَكَادُونَ يَفْقَهُونَ حَدِيثًا,anNisaa,158,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_72.wav,ذَلِكَ الدِّينُ الْقَيِّمُ,atTawbah,72,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_111.wav,وَهُوَ الْعَزِيزُ الْحَكِيمُ,anNahl,111,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_132.wav,رَبَّنَا آمَنَّا بِمَا أَنْزَلْتَ وَاتَّبَعْنَا,alImran,132,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_101.wav,وَإِلَيْهِ تُرْجَعُونَ,alAnkabut,101,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\adDariyat_chunks\ayah_1.wav,بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ,adDariyat,1,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_41.wav,لَا يَسْبِقُونَهُ بِالْقَوْلِ وَهُمْ بِأَمْرِهِ يَعْمَلُونَ,alAnbiyaa,41,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_271.wav,وَأَمَّا الَّذِينَ ابْيَضَّتْ وُجُوهُهُمْ فَفِي رَحْمَةِ اللَّهِ هُمْ فِيهَا خَالِدُونَ,alImran,271,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_152.wav,وَمَا أَمْرُ السَّاعَةِ إِلَّا كَلَمْحِ الْبَصَرِ أَوْ هُوَ أَقْرَبُ,anNahl,152,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_420.wav,يَسْأَلُونَكَ كَأَنَّكَ حَفِيٌّ عَنْهَا,alAaraf,420,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_539.wav,وَأَنْزَلَ مَعَهُمُ الْكِتَابَ بِالْحَقِّ لِيَحْكُمَ بَيْنَ النَّاسِ فِيمَا اخْتَلَفُوا فِيهِ,alBaqara,539,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRahman_chunks\ayah_48.wav,فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ,arRahman,48,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRaad_chunks\ayah_72.wav,وَيَدْرَأُونَ بِالْحَسَنَةِ السَّيِّئَةَ أُولَئِكَ لَهُمْ عُقْبَى الدَّارِ,arRaad,72,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_358.wav,قَدْ خَلَتْ مِنْ قَبْلِكُمْ سُنَنٌ فَسِيرُوا فِي اِلَارْضِ فَانْظُرُوا كَيْفَ كَانَ عَاقِبَةُ الْمُكَذِّبِينَ,alImran,358,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_299.wav,أَوَلَوْ كَانَ آبَاؤُهُمْ لَا يَعْلَمُونَ شَيْئًا وَلَا يَهْتَدُونَ,alMaeda,299,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_274.wav,فَأَخَذَتْهُمُ الصَّاعِقَةُ بِظُلْمِهِمْ ثُمَّ اتَّخَذُوا الْعِجْلَ مِنْ بَعْدِ مَا جَاءَتْهُمُ الْبَيِّنَاتُ فَعَفَوْنَا عَنْ ذَلِكَ,anNisaa,274,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_138.wav,وَالْبَلَدُ الطَّيِّبُ يَخْرُجُ نَبَاتُهُ بِإِذْنِ رَبِّهِ,alAaraf,138,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_113.wav,إِلَّا إِذَا تَمَنَّى أَلْقَى الشَّيْطَانُ فِي أُمْنِيَّتِهِ,alHajj,113,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_487.wav,فَإِنِ انْتَهَوْا فَلَا عُدْوَانَ إِلَّا عَلَى الظَّالِمِينَ,alBaqara,487,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_97.wav,أَمْ لَمْ يَعْرِفُوا رَسُولَهُمْ فَهُمْ لَهُ مُنْكِرُونَ,alMuminun,97,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_161.wav,إِنَّ الَّذِينَ يَسْتَاذِنُونَكَ أُولَئِكَ الَّذِينَ يُومِنُونَ بِاللَّهِ وَرَسُولِهِ,anNour,161,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alQasas_chunks\ayah_116.wav,وَمَا كُنْتَ بِجَانِبِ الْغَرْبِيِّ إِذْ قَضَيْنَا إِلَى مُوسَى اَلَامْ,alQasas,116,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRaad_chunks\ayah_42.wav,قُلِ اِنَّ اللَّهَ يُضِلُّ مَنْ يَشَاءُ وَيَهْدِي إِلَيْهِ مَنَ اَنَابَ,arRaad,42,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_558.wav,وَمَنْ يَرْتَدِدْ مِنْكُمْ عَنْ دِينِهِ فَيَمُتْ وَهُوَ كَافِرٌ فَأُولَئِكَ حَبِطَتَ اَعْمَالُهُمْ فِي الدُّنْيَا وَالَاخِرَةِ,alBaqara,558,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_136.wav,سُقْنَاهُ لِبَلَدٍ مَيِّتٍ فَأَنْزَلْنَا بِهِ الْمَاءَ فَأَخْرَجْنَا بِهِ مِنْ كُلِّ الثَّمَرَاتِ,alAaraf,136,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_355.wav,فَبَدَّلَ الَّذِينَ ظَلَمُوا مِنْهُمْ قَوْلًا غَيْرَ الَّذِي قِيلَ لَهُمْ فَأَرْسَلْنَا عَلَيْهِمْ رِجْزًا مِنَ اَلسَّ,alAaraf,355,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRaad_chunks\ayah_70.wav,لَا يَمْلِكُونَ لِأَنْفُسِهِمْ نَفْعًا وَلَا ضَرًّا,arRaad,70,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_132.wav,إِنْ يُعْفَ عَنْ طَائِفَةٍ مِنْكُمْ تُعَذَّبْ طَائِفَةٌ بِأَنَّهُمْ كَانُوا مُجْرِمِينَ,atTawbah,132,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhqaf_chunks\ayah_29.wav,إِنَّ الَّذِينَ قَالُوا رَبُّنَا اللَّهُ ثُمَّ اسْتَقَامُوا فَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُونَ,alAhqaf,29,Noura Ogbi,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_304.wav,وَلَمَّا رَجَعَ مُوسَى إِلَى قَوْمِهِ غَضْبَانَ أَسِفًا قَالَ بِيسَمَا خَلَفْتُمُونِي مِنْ بَعْدِيَ أَعَجِلْتُمُو أَمْرَ رَبِّكُمْ,alAaraf,304,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_78.wav,وَالَّذِينَ كَذَّبُوا بِآيَاتِنَا وَاسْتَكْبَرُوا عَنْهَا أُولَئِكَ أَصْحَابُ النَّارِ هُمْ فِيهَا خَالِدُونَ,alAaraf,78,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alQasas_chunks\ayah_120.wav,قَالُوا سَاحِرَانِ تَظَاهَرَا,alQasas,120,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_210.wav,وَإِلَهُنَا وَإِلَهُكُمْ وَاحِدٌ وَنَحْنُ لَهُ مُسْلِمُونَ,alAnkabut,210,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_151.wav,وَمَنْ لَمْ يَحْكُمْ بِمَا أَنْزَلَ اللَّهُ فَأُولَئِكَ هُمُ الْفَاسِقُونَ,alMaeda,151,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_253.wav,وَمَنْ يَعْتَصِمْ بِاللَّهِ فَقَدْ هُدِيَ إِلَى صِرَاطٍ مُّسْ,alImran,253,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHujurat_chunks\ayah_1.wav,يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تُقَدِّمُوا بَيْنَ يَدَيْهِ اللَّهِ وَرَسُولِهِ,alHujurat,1,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_654.wav,أَلَمْ تَرَ إِلَى الَّذِينَ خَرَجُوا مِنْ دِيَارِهِمْ وَهُمُو أُولُوفٌ حَذَرَ الْمَوْتِ فَقَالَ لَهُمُ اللَّهُ مُوتُوا ثُمَّ أَحْيَاهُمْ,alBaqara,654,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_210.wav,قُلْ تَعَالَوَا اَتْلُ مَا حَرَّمَ رَبُّكُمْ عَلَيْكُمُو أَلَّا تُشْرِكُوا بِهِ شَيْئًا وَبِالْوَالِدَيْنِ إِحْسَانًا وَلَا تَقْتُلُوا أَوْلَادَكُمْ مِنِ اِمْلَاقٍ,alAnaam,210,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_310.wav,ذَلِكَ أَدْنَى أَنْ يَاتُوا بِالشَّهَادَةِ عَلَى وَجْهِهَا أَوْ يَخَافُوا أَنْ تُرَدَّ أَيْمَانٌ بَعْدَ أَيْمَانِهِمْ,alMaeda,310,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRaad_chunks\ayah_32.wav,وَفِي اِلَارْضِ قِطَعٌ مُتَجَاوِرَاتٌ وَجَنَّاتٌ مِنَ اَعْنَابٍ وَزَرْعٍ وَنَخِيلٍ,arRaad,32,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_74.wav,مَا تَعْبُدُونَ مِنْ دُونِهِ إِلَّا أَسْمَاءً سَمَّيْتُمُوهَا,Yusuf,74,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_25.wav,لَكُمْ فِيهَا فَوَاكِهُ كَثِيرَةٌ وَمِنْهَا تَاكُلُونَ,alMuminun,25,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_419.wav,كُلُوا مِنْ طَيِّبَاتِ مَا رَزَقْنَاكُمْ وَاشْكُرُوا لِلَّهِ إِنْ كُنْتُمُو إِيَّاهُ تَعْبُدُونَ,alBaqara,419,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHajj_chunks\ayah_72.wav,ثُمَّ مَحِلُّهَا إِلَى الْبَيْتِ الْعَتِيقِ,alHajj,72,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_96.wav,قَالَ بَلْ فَعَلَهُ كَبِيرُهُمْ هَذَا فَسْئَ,alAnbiyaa,96,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yasin_chunks\ayah_3.wav,وَالْقُرْآنِ الْحَكِيمِ إِنَّكَ لَمِنَ الْمُرْسَلِينَ عَلَى صِرَاطٍ مُسْتَقِيمٍ,Yasin,3,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_122.wav,وَمِنْهُمُ الَّذِينَ يُوزُونَ النَّبِيءَ وَيَقُولُونَ هُوَ أُذْنٍ,atTawbah,122,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Houd_chunks\ayah_8.wav,لَا إِلَهَ إِلَّا هُوَ فَهَلَ اَنتُمْ مُسْلِمُونَ مَنْ كَانَ يُرِيدُ الْحَيَاةَ الدُّنْيَا وَزِينَتَهَا نُوَفِّ إِلَيْهِمُو أَعْمَالَهُمْ فِيهَا وَهُمْ فِيهَا لَا يُبْخَسُونَ أُولَئِكَ,Houd,8,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_85.wav,وَمَا كُنْتَ تَرْجُوا أَنْ يُلْقَى إِلَيْكَ الْكِتَابُ إِلَّا رَحْمَةً مِنْ رَبِّكَ,alAnkabut,85,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_62.wav,وَأَنَا اخْتَرْتُكَ فَاسْتَمِعْ لِمَا يُوحَى,Israe,62,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alWaqia_chunks\ayah_40.wav,تَنْزِيلٌ مِنْ رَبِّ الْعَالَمِينَ,alWaqia,40,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_162.wav,فَإِنْ تَوَلَّوْا فَاعْلَمَ اَنَّمَا يُرِيدُ اللَّهُ أَنْ يُصِيبَهُمْ بِبَعْضِ ذُنُوبِهِمْ,alMaeda,162,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNajm_chunks\ayah_24.wav,إِنَّ رَبَّكَ هُوَ أَعْلَمُ بِمَنْ ضَلَّ عَنْ سَبِيلِهِ وَهُوَ أَعْلَمُ بِمَنِ اِهْتَدَى,anNajm,24,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_8.wav,وَلَمْ يُظَاهِرُوا عَلَيْكُمُو أَحَدًا فَأَتِمُّوا إِلَيْهِمْ عَهْدَهُمُو إِلَى مُدَّتِهِمْ,atTawbah,8,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yasin_chunks\ayah_59.wav,وَامْتَازُوا الْيَوْمَ أَيُّهَا الْمُجْرِمُونَ,Yasin,59,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alKahf_chunks\ayah_77.wav,وَلِقَائِهِ فَحَبِطَتَ اَعْمَالُهُمْ فَلَا نُقِيمُ لَهُمْ يَوْمَ الْقِيَامَةِ وَزْنًا ذَلِكَ جَزَاؤُهُمْ جَهَنَّمُ بِمَا كَفَرُوا وَاتَّخَذُوا آيَ,alKahf,77,Sheikh Ilyas Hajri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alWaqia_chunks\ayah_8.wav,وَالسَّابِقُونَ السَّابِقُونَ أُولَئِكَ الْمُقَرَّبُونَ فِي جَنَّاتِ النَّعِيمِ,alWaqia,8,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_97.wav,وَأَزْوَاجُهُ أُمَّهَاتُهُمْ,alAhzab,97,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_64.wav,وَإِذْ قُلْنَا لِلْمَلَائِكَةِ اسْجُدُوا لِآدَمَ فَسَجَدُوا إِلَّا إِبْلِيسَ أَبَى وَاسْتَكْبَرَ وَكَانَ مِنَ الْكَافِرِينَ,alBaqara,64,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_52.wav,وَأَقْرَضْتُمُ اللَّهَ قَرْضًا حَسَنًا لَأُكَفِّرَنَّ عَنْكُمْ سَيِّئَاتِكُمْ وَلَأُدْخِلَنَّكُمْ جَنَّاتٍ تَجْرِي مِنْ تَحْتِهَا اَلَانْهَارُ,alMaeda,52,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_63.wav,قَالَ مَوْعِدُكُمْ يَوْمُ الزِّينَةِ وَأَنْ يُحْشَرَ النَّاسُ ضُحًى,Taha,63,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_441.wav,وَلَكُمْ فِي الْقِصَاصِ حَيَاةٌ يَا أُولِي اِلَالْبَابِ لَعَلَّكُمْ تَتَّقُونَ,alBaqara,441,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_177.wav,لَهُمْ دَارُ السَّلَامِ عِنْدَ رَبِّهِمْ وَهُوَ وَلِيُّهُمْ بِمَا كَانُوا يَعْمَلُونَ وَيَوْمَ نَحْشُرُهُمْ جَمِيعًا يَا مَعْشَرَ الْجِنِّ قَدِ اِسْتَكْثَرْتُمْ مِنَ اَلِانسِ وَقَالَ أَوْلِيَاؤُهُمْ مِنَ اَلِانسِ,alAnaam,177,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_75.wav,يُرِيدُ اللَّهُ لِيُبَيِّنَ لَكُمْ وَيَهْدِيَكُمْ سُنَنَ الَّذِينَ مِنْ قَبْلِكُمْ وَيَتُوبَ عَلَيْكُمْ وَاللَّهُ عَلِيمٌ حَكِيمٌ,anNisaa,75,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_660.wav,قَالَ هَلْ عَسِيتُمُو إِنْ كُتِبَ عَلَيْكُمُ الْقِتَالُ أَلَّا تُقَاتِلُوا,alBaqara,660,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Fatir_chunks\ayah_76.wav,ثُمَّ أَوْرَثْنَا الْكِتَابَ الَّذِينَ اصْطَفَيْنَا مِنْ عِبَادِنَا,Fatir,76,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_39.wav,وَلَا يَجْرِمَنَّكُمْ شَنَآنُ قَوْمٍ عَلَى أَلَّا تَعْدِلُوا,alMaeda,39,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_44.wav,ثُمَّ يَوْمَ الْقِيَامَةِ يُخْزِيهِمْ وَيَقُولُ أَيْنَ شُرَكَائِيَ الَّذِينَ كُنْتُمْ تُشَاقُّونِ فِيهِمْ,anNahl,44,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_383.wav,إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ,alBaqara,383,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_87.wav,وَجَعَلَ كَلِمَةَ الَّذِينَ كَفَرُوا السُّفْلَى وَكَلِمَتُ اللَّهِ هِيَ اَلْعُلْيَا,atTawbah,87,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_78.wav,وَيَسِّرْ لِيَ أَمْرِي,Israe,78,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_8.wav,وَحُرِّمَ ذَلِكَ عَلَى الْمُومِنِينَ,anNour,8,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_237.wav,تَجْرِي مِنْ تَحْتِهَا اَلَانْهَارُ خَالِدِينَ فِيهَا,alAnkabut,237,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alQasas_chunks\ayah_5.wav,إِنَّ فِرْعَوْنَ عَلَا فِي اِلَارْضِ وَجَعَلَ أَهْلَهَا شِيَعًا يَسْتَضْعِفُ طَائِفَةً مِنْهُمْ يُذَبِّحُ أَبْنَاءَهُمْ,alQasas,5,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_2.wav,بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ,Yunus,2,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_252.wav,وَمَا لَنَا لَا نُومِنُ بِاللَّهِ وَمَا جَاءَنَا مِنَ الْحَقِّ وَنَطْمَعُ أَنْ يُدْخِلَنَا رَبُّنَا مَعَ الْقَوْمِ الصَّالِحِينَ,alMaeda,252,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_205.wav,قَالُوا أَقْرَرْنَا,alImran,205,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_365.wav,سُقُونَ,alAaraf,365,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_159.wav,وَمَا ظَنُّ الَّذِينَ يَفْتَرُونَ عَلَى اللَّهِ الْكَذِبَ يَوْمَ الْقِيَامَةِ,Yunus,159,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_203.wav,اَوْ فِسْقاً ا۟هِلَّ لِغَيْرِ اللَّهِ بِهِ,alAnaam,203,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_300.wav,يَا أَيُّهَا الَّذِينَ آمَنُوا عَلَيْكُمُو أَنْفُسَكُمْ,alMaeda,300,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_180.wav,قَالُوا تَاللَّهِ إِنَّكَ لَفِي ضَلَالِكَ الْقَدِيمِ,Yusuf,180,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_63.wav,إِنِّيَ أَنَا اللَّهُ لَا إِلَهَ إِلَّا أَنَا فَاعْبُدْنِي وَأَقِمِ اِلصَّلَاةَ لِذِكْرِي,Israe,63,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Ibrahim_chunks\ayah_7.wav,فَأَوْحَى إِلَيْهِمْ رَبُّهُمْ لَنُهْلِكَنَّ الظَّالِمِينَ,Ibrahim,7,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Israe_chunks\ayah_172.wav,وَقُرْآنَ الْفَجْرِ,Israe,172,Israe Derdak,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_79.wav,اللَّهُ نُورُ السَّمَاوَاتِ وَالَارْضِ,anNour,79,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Sad_chunks\ayah_49.wav,قَالَ رَبِّ اغْفِرْ لِي وَهَبْ لِي مُلْكًا لَا يَنْبَغِي لِأَحَدٍ مِنْ بَعْدِي,Sad,49,Hasnae Sbai,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_209.wav,الَّذِينَ يَشْهَدُونَ أَنَّ اللَّهَ حَرَّمَ هَذَا فَإِنْ شَهِدُوا فَلَا تَشْهَدْ مَعَهُمْ وَلَا تَتَّبِعَ اَهْوَاءَ الَّذِينَ كَذَّبُوا بِآيَاتِنَا وَالَّذِينَ لَا يُومِنُونَ بِالَاخِرَةِ وَهُمْ بِرَبِّهِمْ يَعْدِلُونَ,alAnaam,209,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Houd_chunks\ayah_56.wav,نَاتِكَ مِنْ حَقٍّ وَإِنَّكَ لَتَعْلَمُ مَا نُرِيدُ قَالَ لَوَ اَنَّ لِي بِكُمْ قُوَّةً اَوَ اوِي إِلَى رُكْنٍ شَدِيدٍ قَالُواْ يَا لُوطُ إِنَّا رُسُلُ رَبِّكَ لَنْ يَصِلُوا,Houd,56,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\atTawbah_chunks\ayah_38.wav,فَعَسَى أُولَئِكَ أَنْ يَكُونُوا مِنَ الْمُهْتَدِينَ,atTawbah,38,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_59.wav,وَلَقَدَ اَرَيْنَاهُ آيَاتِنَا كُلَّهَا فَكَذَّبَ وَأَبَى,Taha,59,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMulk_chunks\ayah_45.wav,فَلَمَّا رَأَوْهُ زُلْفَةً سُيئَتْ وُجُوهُ الَّذِينَ كَفَرُوا وَقِيلَ هَذَا الَّذِي كُنْتُمْ بِهِ تَدَّعُونَ,alMulk,45,MIXED,MIXED
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_512.wav,إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ,alImran,512,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_92.wav,وَكَذَلِكَ نَجْزِي الْمُجْرِمِينَ,alAaraf,92,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAhzab_chunks\ayah_82.wav,إِنَّ فِي ذَلِكَ لَآيَةً لِكُلِّ عَبْدٍ مُنِيبٍ,alAhzab,82,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_342.wav,رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ,alMaeda,342,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_513.wav,فَمِنَ النَّاسِ مَنْ يَقُولُ رَبَّنَا آتِنَا فِي الدُّنْيَا وَمَا لَهُ فِي اِلَاخِرَةِ مِنْ خَلَاقٍ,alBaqara,513,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_17.wav,فَتَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ,alMuminun,17,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_220.wav,وَحَسِبُوا أَلَّا تَكُونَ فِتْنَةٌ فَعَمُوا وَصَمُّوا ثُمَّ تَابَ اللَّهُ عَلَيْهِمْ ثُمَّ عَمُوا وَصَمُّوا,alMaeda,220,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnbiyaa_chunks\ayah_77.wav,ضَعُ الْمَوَازِينَ الْقِسْطَ لِيَوْمِ الْقِيَامَةِ فَلَا تُظْلَمُ نَفْسٌ شَيْئًا,alAnbiyaa,77,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_202.wav,وَيَسْعَوْنَ فِي اِلَارْضِ فَسَادًا,alMaeda,202,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_265.wav,فَإِذَا جَاءَتْهُمُ الْحَسَنَةُ قَالُوا لَنَا هَذِهِ وَإِنْ تُصِبْهُمْ سَيِّئَةٌ يَطَّيَّرُوا بِمُوسَى وَمَنْ مَعَهُ,alAaraf,265,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_103.wav,وَيَجْعَلُونَ لِلَّهِ الْبَنَاتِ سُبْحَانَهُ,anNahl,103,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_166.wav,إِنَّهُ هُوَ الْعَزِيزُ الْحَكِيمُ,alAnkabut,166,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_171.wav,وَمَا اللَّهُ بِغَافِلٍ عَمَّا يَعْمَلُونَ,alBaqara,171,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Taha_chunks\ayah_79.wav,وَلَا يُفْلِحُ السَّاحِرُ حَيْثُ أَتَى,Taha,79,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHujurat_chunks\ayah_41.wav,وَزَيَّنَهُ فِي قُلُوبِكُمْ وَكَرَّهَ إِلَيْكُمُ الْكُفْرَ وَالْفُسُوقَ وَالْعِصْيَانَ,alHujurat,41,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRaad_chunks\ayah_31.wav,وَمَا لَهُ مِنْ دُونِهِ مِنْ وَالْ,arRaad,31,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Sad_chunks\ayah_37.wav,وَمَا خَلَقْنَا السَّمَاءَ وَالَارْضَ وَمَا بَيْنَهُمَا بَاطِلًا,Sad,37,Hasnae Sbai,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_128.wav,وَلَكِنَّ النَّاسَ أَنْفُسَهُمْ يَظْلِمُونَ,Yunus,128,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_772.wav,ذَلِكَ بِأَنَّهُمْ قَالُوا إِنَّمَا الْبَيْعُ مِثْلُ الرِّبَا,alBaqara,772,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnaam_chunks\ayah_236.wav,وَبِذَلِكَ أُمِرْتَ وَأَنَا أَوَّلُ الْمُسْلِمِينَ,alAnaam,236,Sheikh Mohamed Sayid,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_56.wav,طْ,alAaraf,56,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yunus_chunks\ayah_208.wav,إِنَّ اللَّهَ سَيُبْطِلُهُ,Yunus,208,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMuminun_chunks\ayah_39.wav,قُلْ رَبِّ إِمَّا تُرِيَنِّي مَا يُوعَدُونَ رَبِّ فَلَا تَجْعَلْنِي فِي الْقَوْمِ الظَّالِمِينَ,alMuminun,39,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Fatir_chunks\ayah_10.wav,لَا إِلَهَ إِلَّا هُوَ,Fatir,10,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_176.wav,كَانَتْ مِنَ الْغَابِرِينَ,alAnkabut,176,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_430.wav,أَيُشْرِكُونَ مَا لَا يَخْلُقُ شَيْئًا وَهُمْ يُخْلَقُونَ,alAaraf,430,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Ibrahim_chunks\ayah_31.wav,وَيُذَبِّحُونَ أَبْنَاءَكُمْ وَيَسْتَحْيُونَ نِسَاءَكُمْ,Ibrahim,31,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_702.wav,لَا إِكْرَاهَ فِي الدِّينِ,alBaqara,702,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_18.wav,يَتْلُوا عَلَيْهِمُو ءَايَاتِنَا,alAnkabut,18,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_693.wav,اللَّهُ لَا إِلَهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ,alBaqara,693,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Yusuf_chunks\ayah_62.wav,وَدَخَلَ مَعَهُ السِّجْنَ فَتَيَانِ,Yusuf,62,Boutayna El Ghoumari,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNisaa_chunks\ayah_136.wav,أُولَئِكَ الَّذِينَ يَعْلَمُ اللَّهُ مَا فِي قُلُوبِهِمْ فَأَعْرِضْ عَنْهُمْ وَعِظْهُمْ وَقُلْ لَهُمْ فِي أَنْفُسِهِمْ قَوْلًا بَلِيغًا,anNisaa,136,Sheikh Yasin Al-Jaza'iri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNahl_chunks\ayah_211.wav,مَنْ كَفَرَ بِاللَّهِ مِنْ بَعْدِ إِيمَانِهِ إِلَّا مَنُ اُكْرِهَ وَقَلْبُهُ مُطْمَئِنٌّ بِالِايمَانِ,anNahl,211,Sheikh Mohamed Al-'ayraoui,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\arRahman_chunks\ayah_30.wav,يُعْرَفُ الْمُجْرِمُونَ بِسِيمَاهُمْ فَيُوخَذُ بِالنَّوَاصِي وَالَاقْدَامِ,arRahman,30,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alMaeda_chunks\ayah_31.wav,أَوْ لَامَسْتُمُ النِّسَاءَ فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا فَامْسَحُوا بِوُجُوهِكُمْ,alMaeda,31,Sheikh Omar Al-Qazabri,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alHijr_chunks\ayah_7.wav,نَاهَا وَأَلْقَيْنَا فِيهَا رَوَاسِيَ وَأَنْبَتْنَا فِيهَا مِنْ كُلِّ شَيْءٍ مَوْزُونٍ وَجَعَلْنَا لَكُمْ فِيهَا مَعَايِشَ وَمَنْ لَسْتُمْ لَهُ بِرَازِقِينَ وَإِنْ مِنْ شَيْءٍ اِلَّا عِنْدَنَا خَزَائِنُهُ,alHijr,7,Sheikh Zakaria ElKhaoua,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alImran_chunks\ayah_281.wav,وَأَكْثَرُهُمُ الْفَاسِقُونَ,alImran,281,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnfal_chunks\ayah_132.wav,إِنْ يَعْلَمِ اللَّهُ فِي قُلُوبِكُمْ خَيْرًا يُوتِكُمْ خَيْرًا مِمَّا أُخِذَ مِنْكُمْ وَيَغْفِرْ لَكُمْ,alAnfal,132,Sheikh Al-'Uyun ElKouchi,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\anNour_chunks\ayah_23.wav,لَوْلَا جَاءُوا عَلَيْهِ بِأَرْبَعَةِ شُهَدَاءِ,anNour,23,Sheikh Abdel Basset Abdessamad,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAaraf_chunks\ayah_177.wav,وَلُوطًا اِذْ قَالَ لِقَوْمِهِ أَتَاتُونَ الْفَاحِشَةَ مَا سَبَقَكُمْ بِهَا مِنَ اَحَدٍ مِنَ الْعَالَمِينَ,alAaraf,177,Sheikh Al-Husari,M
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\asSafat_chunks\ayah_145.wav,فَسَوْفَ يَعْلَمُونَ,asSafat,145,Oumaima Rtal,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alAnkabut_chunks\ayah_69.wav,إِنَّهُ لَذُو حَظٍّ عَظِيمٍ,alAnkabut,69,Yousra Atti,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\Ibrahim_chunks\ayah_78.wav,فَلَا تَلُومُونِي وَلُومُوا أَنْفُسَكُمْ مَا أَنَا بِمُصْرِخِكُمْ,Ibrahim,78,Safiyah Sheikh,F
+C:\Users\HP\Desktop\CAPSTONE\DataPrep\alBaqara_chunks\ayah_152.wav,فَوَيْلٌ لِلَّذِينَ يَكْتُبُونَ الْكِتَابَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَذَا مِنْ عِنْدِ اللَّهِ لِيَشْتَرُوا بِهِ ثَمَنًا قَلِيلًا,alBaqara,152,Sheikh Abdel Basset Abdessamad,M

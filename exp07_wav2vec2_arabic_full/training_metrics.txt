@@ -1,0 +1,34 @@
+Trial3F_Wav2Vec2Arabic_FullFT
+=============================
+
+Starting model : jonatasgrosman/wav2vec2-large-xlsr-53-arabic (no Quran background)
+Method         : Full fine-tuning (CNN frozen), CTC
+Learning rate  : 1e-4
+Seeds          : 42, 43
+Training set   : original train split; validation split for monitoring; test = Al-Husari + Safiyah Sheikh (never used in training)
+
+Hyperparameters:
+  per_device_train_batch_size=2, num_train_epochs=10, warmup_steps=100, fp16=True, gradient_checkpointing=True, group_by_length=True, convolutional feature encoder frozen, new CTC output layer, eval + save every 250 steps, load_best_model_at_end=True (best validation WER), AdamW with linear decay, weight_decay=0
+
+Why this trial:
+  Wav2Vec2 with CTC and no Quran background.
+
+Run V_arabic_s42 (seed 42, trained in 127.8 min, trainable parameters 311290044):
+  wer_raw                  0.1649 (16.49%)
+  cer_raw                  0.0369 (3.69%)
+  wer_strip_diacritics     0.1356 (13.56%)
+  cer_strip_diacritics     0.0368 (3.68%)
+  wer_normalize_letters    0.1342 (13.42%)
+  cer_normalize_letters    0.0362 (3.62%)
+
+Run V_arabic_s43 (seed 43, trained in 124.4 min, trainable parameters 311290044):
+  wer_raw                  0.1534 (15.34%)
+  cer_raw                  0.0353 (3.53%)
+  wer_strip_diacritics     0.1231 (12.31%)
+  cer_strip_diacritics     0.0348 (3.48%)
+  wer_normalize_letters    0.1219 (12.19%)
+  cer_normalize_letters    0.0341 (3.41%)
+
+Mean +/- standard deviation over seeds (normalized, the headline numbers):
+  WER 12.80 +/- 0.87 %
+  CER 3.52 +/- 0.15 %

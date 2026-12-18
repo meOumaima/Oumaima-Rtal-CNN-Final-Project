@@ -1,0 +1,23 @@
+{
+  "name": "W_general_full_s43",
+  "family": "whisper",
+  "init": "openai/whisper-base",
+  "mode": "full",
+  "seed": 43,
+  "lr": 1e-05,
+  "steps_or_epochs": 1000,
+  "trainable_params": 71825920,
+  "train_minutes": 4.6,
+  "wer_raw": 0.3251665592091124,
+  "cer_raw": 0.07979735573952798,
+  "wer_strip_diacritics": 0.29443369868901786,
+  "cer_strip_diacritics": 0.08824144566217686,
+  "wer_normalize_letters": 0.2919621749408983,
+  "cer_normalize_letters": 0.08671825977828906,
+  "wer_norm_gender_F": 0.21338324754328497,
+  "wer_norm_gender_M": 0.3153856883805273,
+  "wer_norm_reciter_Safiyah Sheikh": 0.21338324754328497,
+  "wer_norm_reciter_Sheikh Al-Husari": 0.3153856883805273,
+  "n_empty_predictions": 0,
+  "n_test_samples": 1250
+}

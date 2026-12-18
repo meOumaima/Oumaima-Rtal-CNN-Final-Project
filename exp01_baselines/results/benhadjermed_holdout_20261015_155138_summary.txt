@@ -1,0 +1,11 @@
+Model: C:\Users\HP\Desktop\CNN\Project\_models\benhadjermed_clean
+Split: holdout_test (1250 samples)
+Time: 3630.7s (2.90s/sample)
+
+Metrics:
+  wer_raw                    0.6568
+  cer_raw                    0.1673
+  wer_strip_diacritics       0.2289
+  cer_strip_diacritics       0.0791
+  wer_normalize_letters      0.2118
+  cer_normalize_letters      0.0693

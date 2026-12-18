@@ -1,0 +1,42 @@
+Trial3D_WhisperTarteel_DecoderOnly
+==================================
+
+Starting model : tarteel-ai/whisper-base-ar-quran (Quran background)
+Method         : Decoder-only (encoder frozen)
+Learning rate  : 1e-5
+Seeds          : 42, 43, 44
+Training set   : original train split; validation split for monitoring; test = Al-Husari + Safiyah Sheikh (never used in training)
+
+Hyperparameters:
+  per_device_train_batch_size=16, gradient_accumulation_steps=1, warmup_steps=100, max_steps=1000, fp16=True, gradient_checkpointing=False, eval every 250 steps (validation loss), logging every 25 steps, no intermediate checkpoints (the final model, step 1000, is the one tested), AdamW with linear decay, weight_decay=0
+
+Why this trial:
+  Only the writing part (decoder) is trained. Answers: is it enough, or should the whole model change?
+
+Run W_tarteel_decoder_s42 (seed 42, trained in 3.0 min, trainable parameters 52003328):
+  wer_raw                  0.0917 (9.17%)
+  cer_raw                  0.0299 (2.99%)
+  wer_strip_diacritics     0.0775 (7.75%)
+  cer_strip_diacritics     0.0307 (3.07%)
+  wer_normalize_letters    0.0765 (7.65%)
+  cer_normalize_letters    0.0301 (3.01%)
+
+Run W_tarteel_decoder_s43 (seed 43, trained in 2.9 min, trainable parameters 52003328):
+  wer_raw                  0.0965 (9.65%)
+  cer_raw                  0.0323 (3.23%)
+  wer_strip_diacritics     0.0824 (8.24%)
+  cer_strip_diacritics     0.0316 (3.16%)
+  wer_normalize_letters    0.0813 (8.13%)
+  cer_normalize_letters    0.0310 (3.10%)
+
+Run W_tarteel_decoder_s44 (seed 44, trained in 3.0 min, trainable parameters 52003328):
+  wer_raw                  0.0931 (9.31%)
+  cer_raw                  0.0316 (3.16%)
+  wer_strip_diacritics     0.0777 (7.77%)
+  cer_strip_diacritics     0.0325 (3.25%)
+  wer_normalize_letters    0.0767 (7.67%)
+  cer_normalize_letters    0.0320 (3.20%)
+
+Mean +/- standard deviation over seeds (normalized, the headline numbers):
+  WER 7.82 +/- 0.27 %
+  CER 3.10 +/- 0.09 %

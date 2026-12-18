@@ -1,0 +1,23 @@
+{
+  "name": "W_tarteel_decoder_s44",
+  "family": "whisper",
+  "init": "tarteel-ai/whisper-base-ar-quran",
+  "mode": "decoder_only",
+  "seed": 44,
+  "lr": 1e-05,
+  "steps_or_epochs": 1000,
+  "trainable_params": 52003328,
+  "train_minutes": 3.0,
+  "wer_raw": 0.0930582419944122,
+  "cer_raw": 0.0315704930186581,
+  "wer_strip_diacritics": 0.07769181173436493,
+  "cer_strip_diacritics": 0.03254413118045679,
+  "wer_normalize_letters": 0.07672469374597034,
+  "cer_normalize_letters": 0.031959841037439866,
+  "wer_norm_gender_F": 0.06036499766027141,
+  "wer_norm_gender_M": 0.08160133909889804,
+  "wer_norm_reciter_Safiyah Sheikh": 0.06036499766027141,
+  "wer_norm_reciter_Sheikh Al-Husari": 0.08160133909889804,
+  "n_empty_predictions": 0,
+  "n_test_samples": 1250
+}

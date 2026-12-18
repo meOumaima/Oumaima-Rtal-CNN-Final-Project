@@ -1,0 +1,11 @@
+Model: C:\Users\HP\Desktop\CAPSTONE\warsh_whisper\whisper-warsh-finetuned-final-v2-clean
+Split: holdout_test (1250 samples)
+Time: 2087.9s (1.67s/sample)
+
+Metrics:
+  wer_raw                    0.1944
+  cer_raw                    0.1129
+  wer_strip_diacritics       0.1788
+  cer_strip_diacritics       0.1150
+  wer_normalize_letters      0.1763
+  cer_normalize_letters      0.1140

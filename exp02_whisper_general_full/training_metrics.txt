@@ -1,0 +1,42 @@
+Trial3A_WhisperGeneral_FullFT
+=============================
+
+Starting model : openai/whisper-base (general, no Quran background)
+Method         : Full fine-tuning
+Learning rate  : 1e-5
+Seeds          : 42, 43, 44
+Training set   : original train split; validation split for monitoring; test = Al-Husari + Safiyah Sheikh (never used in training)
+
+Hyperparameters:
+  per_device_train_batch_size=16, gradient_accumulation_steps=1, warmup_steps=100, max_steps=1000, fp16=True, gradient_checkpointing=False, eval every 250 steps (validation loss), logging every 25 steps, no intermediate checkpoints (the final model, step 1000, is the one tested), AdamW with linear decay, weight_decay=0
+
+Why this trial:
+  Baseline: Whisper with no Quran background, all weights trained. Answers: does the starting model matter?
+
+Run W_general_full_s42 (seed 42, trained in 4.6 min, trainable parameters 71825920):
+  wer_raw                  0.3314 (33.14%)
+  cer_raw                  0.0818 (8.18%)
+  wer_strip_diacritics     0.2987 (29.87%)
+  cer_strip_diacritics     0.0904 (9.04%)
+  wer_normalize_letters    0.2968 (29.68%)
+  cer_normalize_letters    0.0890 (8.90%)
+
+Run W_general_full_s43 (seed 43, trained in 4.6 min, trainable parameters 71825920):
+  wer_raw                  0.3252 (32.52%)
+  cer_raw                  0.0798 (7.98%)
+  wer_strip_diacritics     0.2944 (29.44%)
+  cer_strip_diacritics     0.0882 (8.82%)
+  wer_normalize_letters    0.2920 (29.20%)
+  cer_normalize_letters    0.0867 (8.67%)
+
+Run W_general_full_s44 (seed 44, trained in 4.7 min, trainable parameters 71825920):
+  wer_raw                  0.3279 (32.79%)
+  cer_raw                  0.0801 (8.01%)
+  wer_strip_diacritics     0.2963 (29.63%)
+  cer_strip_diacritics     0.0885 (8.85%)
+  wer_normalize_letters    0.2939 (29.39%)
+  cer_normalize_letters    0.0871 (8.71%)
+
+Mean +/- standard deviation over seeds (normalized, the headline numbers):
+  WER 29.42 +/- 0.24 %
+  CER 8.76 +/- 0.12 %

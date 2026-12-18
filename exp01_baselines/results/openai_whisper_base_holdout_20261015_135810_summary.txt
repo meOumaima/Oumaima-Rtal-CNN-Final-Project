@@ -1,0 +1,11 @@
+Model: openai/whisper-base
+Split: holdout_test (1250 samples)
+Time: 599.9s (0.48s/sample)
+
+Metrics:
+  wer_raw                    1.0876
+  cer_raw                    0.5441
+  wer_strip_diacritics       0.6184
+  cer_strip_diacritics       0.2786
+  wer_normalize_letters      0.6115
+  cer_normalize_letters      0.2727

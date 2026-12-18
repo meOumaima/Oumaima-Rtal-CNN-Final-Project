@@ -1,0 +1,11 @@
+Model: tarteel-ai/whisper-base-ar-quran
+Split: holdout_test (1250 samples)
+Time: 1119.4s (0.90s/sample)
+
+Metrics:
+  wer_raw                    0.1426
+  cer_raw                    0.0401
+  wer_strip_diacritics       0.1335
+  cer_strip_diacritics       0.0415
+  wer_normalize_letters      0.1215
+  cer_normalize_letters      0.0385

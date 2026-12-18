@@ -1,0 +1,11 @@
+Model: jonatasgrosman/wav2vec2-large-xlsr-53-arabic
+Split: holdout_test (1250 samples)
+Time: 974.4s (0.78s/sample)
+
+Metrics:
+  wer_raw                    0.9347
+  cer_raw                    0.2987
+  wer_strip_diacritics       0.8211
+  cer_strip_diacritics       0.2972
+  wer_normalize_letters      0.8144
+  cer_normalize_letters      0.2871
