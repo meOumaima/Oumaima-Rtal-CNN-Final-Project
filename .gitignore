@@ -1,0 +1,11 @@
+*.zip
+*.rar
+*.7z
+*.wav
+*.mp3
+*.flac
+*.safetensors
+*.bin
+*.pt
+*.pth
+__pycache__/
